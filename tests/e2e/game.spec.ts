@@ -5,7 +5,7 @@ const button = (page: Page, name: string | RegExp) => page.getByRole('button', {
 
 async function open(page: Page, at: string) {
   await page.clock.install({ time: new Date(at) })
-  await page.goto('/')
+  await page.goto('./')
 }
 
 async function say(page: Page, text: string) {

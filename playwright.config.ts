@@ -4,7 +4,8 @@ export default defineConfig({
   testDir: 'tests/e2e',
   fullyParallel: true,
   use: {
-    baseURL: 'http://localhost:4180',
+    // The same path GitHub Pages uses, so a link that only works at the top of a domain fails here.
+    baseURL: 'http://localhost:4180/twona/',
     // An installed browser, so there is nothing extra to download. Set BROWSER_CHANNEL=chrome to use Chrome.
     channel: process.env.BROWSER_CHANNEL ?? 'msedge',
   },
@@ -13,8 +14,8 @@ export default defineConfig({
     { name: 'desktop', use: { viewport: { width: 1440, height: 900 } } },
   ],
   webServer: {
-    command: 'npm run build && npx vite preview --port 4180 --strictPort',
-    url: 'http://localhost:4180',
+    command: 'npx vite build && npx vite preview --port 4180 --strictPort --base /twona/',
+    url: 'http://localhost:4180/twona/',
     reuseExistingServer: false,
   },
 })
