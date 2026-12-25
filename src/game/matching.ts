@@ -1,4 +1,4 @@
-import { TYPO_RULES } from './config'
+import { NOT_TYPOS, TYPO_RULES } from './config'
 import type { Answer } from './types'
 
 export type GuessResult =
@@ -63,6 +63,8 @@ function findAnswer(answers: Answer[], guess: string): Answer | null {
     answerKeys(answer).some((key) => [...pluralForms(key)].some((form) => guessForms.has(form))),
   )
   if (plurals.length > 0) return plurals.length === 1 ? plurals[0]! : null
+
+  if ([...guessForms].some((form) => (NOT_TYPOS as readonly string[]).includes(form))) return null
 
   let best: { answer: Answer; distance: number } | null = null
   let tied = false
