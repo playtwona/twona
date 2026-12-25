@@ -1,0 +1,174 @@
+import { describe, expect, it } from 'vitest'
+import { getPrompt } from '../src/game/content'
+import { openDaily, runScore, updateDaily } from '../src/game/daily'
+import { endPrompt, guess, msLeft, newRun, nextPrompt, startPrompt, tick, type Run } from '../src/game/run'
+import { listedPoints, missedAnswers, promptScore } from '../src/game/scoring'
+import { shareText } from '../src/game/share'
+import { emptySave, load, save, STORAGE_KEY, type SaveData } from '../src/game/storage'
+import { currentStreak, NO_STREAK, recordFinish } from '../src/game/streaks'
+
+const T0 = 1_800_000_000_000
+const cars = getPrompt('animal-car')
+const playing = () => startPrompt(newRun(['animal-car', 'food-money']), T0)
+
+function memoryStore(initial?: string) {
+  const data = new Map<string, string>(initial === undefined ? [] : [[STORAGE_KEY, initial]])
+  return { getItem: (k: string) => data.get(k) ?? null, setItem: (k: string, v: string) => void data.set(k, v) }
+}
+
+describe('timer', () => {
+  it('runs from a stored deadline', () => {
+    const run = playing()
+    expect(msLeft(run, T0)).toBe(30_000)
+    expect(msLeft(run, T0 + 12_000)).toBe(18_000)
+    expect(tick(run, T0 + 29_999).phase).toBe('playing')
+    expect(tick(run, T0 + 30_000).phase).toBe('reveal')
+  })
+
+  it('cannot be restarted, or extended by moving the clock back', () => {
+    const run = playing()
+    expect(startPrompt(run, T0 + 20_000)).toBe(run)
+    expect(msLeft(run, T0 - 3_600_000)).toBe(30_000)
+  })
+
+  it('refuses a guess that arrives late', () => {
+    const late = guess(playing(), cars, 'jaguar', T0 + 30_000)
+    expect(late.result).toBeNull()
+    expect(late.run.phase).toBe('reveal')
+    expect(late.run.found[0]).toEqual([])
+  })
+})
+
+describe('playing', () => {
+  it('scores hits once and charges nothing for misses', () => {
+    let run = playing()
+    const kinds = ['jaguar', 'toaster', 'Jaguar', 'cobra', 'fox'].map((text) => {
+      const next = guess(run, cars, text, T0 + 1)
+      run = next.run
+      return next.result?.kind
+    })
+    expect(kinds).toEqual(['hit', 'miss', 'repeat', 'hit', 'hit'])
+    expect(promptScore(cars, run.found[0]!)).toBe(1 + 3 + 3)
+  })
+
+  it('moves through every phase, with "I’m done" ending early', () => {
+    let run = endPrompt(playing())
+    expect(run).toMatchObject({ phase: 'reveal', deadline: null })
+    run = nextPrompt(run)
+    expect(run).toMatchObject({ phase: 'ready', index: 1 })
+    run = nextPrompt(endPrompt(startPrompt(run, T0)))
+    expect(run.phase).toBe('finished')
+    expect(nextPrompt(run)).toBe(run)
+  })
+
+  it('reveals missed answers with obscure extras kept apart', () => {
+    const { main, extras } = missedAnswers(cars, ['Jaguar', 'Fox'])
+    expect(main).toHaveLength(14)
+    expect(main.map((a) => a.text)).not.toContain('Jaguar')
+    expect(extras.every((a) => a.extra)).toBe(true)
+    expect(extras.map((a) => a.text)).not.toContain('Fox')
+  })
+})
+
+describe('streaks', () => {
+  const play = (...days: string[]) => days.reduce(recordFinish, NO_STREAK)
+
+  it('grows on consecutive days, including across a clock change', () => {
+    expect(play('2027-03-13', '2027-03-14', '2027-03-15')).toMatchObject({ current: 3, best: 3 })
+  })
+
+  it('resets after a missed day but keeps the best', () => {
+    const streak = play('2027-01-01', '2027-01-02')
+    expect(currentStreak(streak, '2027-01-03')).toBe(2)
+    expect(currentStreak(streak, '2027-01-04')).toBe(0)
+    expect(recordFinish(streak, '2027-01-04')).toMatchObject({ current: 1, best: 2 })
+  })
+
+  it('ignores a repeat of the same day and an earlier day', () => {
+    const streak = play('2027-01-01', '2027-01-02')
+    expect(recordFinish(streak, '2027-01-02')).toBe(streak)
+    expect(recordFinish(streak, '2027-01-01')).toBe(streak)
+    expect(currentStreak(streak, '2027-01-01')).toBe(2)
+  })
+})
+
+describe('daily game', () => {
+  const day = '2026-12-25'
+  const reload = (data: SaveData) => {
+    const store = memoryStore()
+    save(store, data)
+    return load(store)
+  }
+  const finish = (run: Run): Run => {
+    while (run.phase !== 'finished') run = nextPrompt(endPrompt(startPrompt(run, T0)))
+    return run
+  }
+
+  it('resumes after a refresh without adding time or losing answers', () => {
+    let data = openDaily(emptySave(), day, T0)!
+    let run = startPrompt(data.daily!.run, T0)
+    run = guess(run, getPrompt(run.promptIds[0]!), 'jaguar', T0 + 5_000).run
+    data = openDaily(reload(updateDaily(data, run)), day, T0 + 10_000)!
+    expect(data.daily!.run.found[0]).toEqual(['Jaguar'])
+    expect(msLeft(data.daily!.run, T0 + 10_000)).toBe(20_000)
+    expect(openDaily(data, day, T0 + 60_000)!.daily!.run.phase).toBe('reveal')
+  })
+
+  it('counts a finished day once and will not replay it', () => {
+    const opened = openDaily(emptySave(), day, T0)!
+    const once = updateDaily(opened, finish(opened.daily!.run))
+    expect(once.scores).toEqual({ [day]: 0 })
+    expect(once.streak).toEqual({ current: 1, best: 1, lastDay: day })
+    expect(updateDaily(once, once.daily!.run).streak).toEqual(once.streak)
+    expect(openDaily(once, day, T0)!.daily!.run.phase).toBe('finished')
+
+    const tomorrow = openDaily(once, '2026-12-26', T0)!
+    expect(tomorrow.daily!.run.phase).toBe('ready')
+    expect(openDaily(tomorrow, day, T0)).toBeNull()
+  })
+
+  it('drops an unfinished game when the day changes', () => {
+    const opened = openDaily(emptySave(), day, T0)!
+    const next = openDaily(updateDaily(opened, startPrompt(opened.daily!.run, T0)), '2026-12-26', T0)!
+    expect(next.daily).toMatchObject({ day: '2026-12-26', run: { index: 0, phase: 'ready' } })
+    expect(next.streak.current).toBe(0)
+  })
+
+  it('credits a game finished after midnight to the day it began', () => {
+    const opened = openDaily(emptySave(), day, T0)!
+    expect(updateDaily(opened, finish(opened.daily!.run)).streak.lastDay).toBe(day)
+  })
+})
+
+describe('storage', () => {
+  it.each([undefined, 'not json', 'null', '{"version":99}', '{"version":1}'])('starts fresh from %s', (raw) => {
+    expect(load(memoryStore(raw))).toEqual(emptySave())
+  })
+
+  it('survives a browser that blocks storage', () => {
+    const blocked = {
+      getItem: () => { throw new Error('blocked') },
+      setItem: () => { throw new Error('blocked') },
+    }
+    expect(load(blocked)).toEqual(emptySave())
+    expect(save(blocked, emptySave())).toBe(false)
+  })
+})
+
+describe('share text', () => {
+  const run = openDaily(emptySave(), '2026-12-25', T0)!.daily!.run
+  const prompts = run.promptIds.map(getPrompt)
+
+  it('shows number, score and one emoji per prompt', () => {
+    const all = cars.answers.filter((a) => !a.extra).map((a) => a.text)
+    const found = [all, ['Bread'], [], [], []]
+    expect(shareText(1, prompts, found)).toBe(`Double Duty #1\nScore: ${listedPoints(cars) + 1}\n🟢🟠⚪⚪⚪`)
+    expect(runScore({ ...run, found })).toBe(listedPoints(cars) + 1)
+  })
+
+  it('never contains an answer', () => {
+    const found = prompts.map((p) => p.answers.map((a) => a.text))
+    const text = shareText(1, prompts, found).toLowerCase()
+    for (const answer of found.flat()) expect(text).not.toContain(answer.toLowerCase())
+  })
+})

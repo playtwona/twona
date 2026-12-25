@@ -1,0 +1,16 @@
+{
+  "daily": [
+    ["animal-car", "food-money", "furniture-other", "movie-place", "bird-name"],
+    ["flower-girl", "bird-verb", "soap-word", "cheese-place", "carpart-other"],
+    ["candy-space", "hairstyle-other", "kitchen-verb", "band-place", "food-man"],
+    ["food-endearment", "president-name", "cocktail-other", "fish-verb", "car-sky"],
+    ["team-bird", "boardgame-word", "bakery-other", "plant-body", "euro-city-name"],
+    ["gem-color", "farm-verb", "shoe-other", "drink-place", "president-word"],
+    ["capital-name", "wear-verb", "team-nature", "food-insult", "country-word"]
+  ],
+  "practice": [
+    "fruit-color", "flower-color", "spice-name", "food-woman", "calendar-name",
+    "drink-color", "myth-brand", "shoe-body", "wear-place", "dog-place",
+    "baseball-kitchen", "suv-place", "nato-name", "vehicle-verb", "musical-word"
+  ]
+}

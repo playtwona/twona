@@ -84,6 +84,8 @@ Research and recommendations only. Nothing here gets built, signed up for or dep
 
 Direction from the user: this is a small project, so use managed, secure services for sign-in and payments and build neither ourselves. Which services is still open.
 
+Update, 2026-12-25: the goal is to go paid eventually, and the user does not want to run any of the payment side. That makes a merchant of record (point 3 below) the default choice.
+
 ### Prototype: a static site with no accounts
 - Recommended host: Cloudflare (Pages, or Workers static assets). Static requests are free and unlimited on the free plan, and server code can be added later on the same platform (100,000 requests a day free, then a $5/month plan).
 - Avoid Vercel's free plan if this might make money: it is limited to non-commercial personal use.
@@ -109,4 +111,4 @@ This turns a static site into a real service, so treat it as its own project pha
 Almost nothing, which is the point. Keep the game logic free of React and browser calls (already in the plan) so the same matching code can run on a server later. Keep loading prompts behind one small module, so its source can change from a bundled file to an API.
 
 ### Decide later
-Ads or paid; one-time unlock or subscription; whether streaks should sync between devices (that alone would require accounts).
+One-time unlock or subscription; whether streaks should sync between devices (that alone would require accounts).

@@ -1,6 +1,6 @@
 # Prompt review sheet
 
-Generated from `content/prompts.json` by `scripts/check-prompts.py`. Edit the JSON, not this file.
+Generated from `content/prompts.json` by `scripts/review-sheet.py`. Edit the JSON, not this file.
 
 - **Obvious** scores 1, **Sneaky** scores 3.
 - **Also accepted**: fair but obscure, so it counts for 3 if typed.
