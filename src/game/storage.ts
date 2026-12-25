@@ -1,4 +1,4 @@
-import { allPrompts, getPrompt } from './content'
+import { getPrompt, hasPrompt } from './content'
 import type { Run } from './run'
 import { NO_STREAK, type Streak } from './streaks'
 import type { Day } from './types'
@@ -24,33 +24,59 @@ export const emptySave = (): SaveData => ({
   streak: NO_STREAK,
 })
 
-/** Read saved data. Missing, damaged or unknown data gives a fresh start, never a crash. */
+const isObject = (value: unknown): value is Record<string, unknown> =>
+  typeof value === 'object' && value !== null && !Array.isArray(value)
+const isCount = (value: unknown) => Number.isInteger(value) && (value as number) >= 0
+const isDay = (value: unknown) => typeof value === 'string' && !Number.isNaN(Date.parse(`${value}T00:00:00Z`))
+const isTextList = (value: unknown): value is string[] =>
+  Array.isArray(value) && value.every((item) => typeof item === 'string')
+
+/** Also rejects a run whose prompts have since been removed from the content. */
+function isDaily(value: unknown): boolean {
+  if (!isObject(value) || !isDay(value.day) || !isObject(value.run)) return false
+  const { promptIds, index, phase, deadline, found, rejected } = value.run
+  return (
+    isTextList(promptIds) &&
+    promptIds.every(hasPrompt) &&
+    isCount(index) &&
+    (index as number) < promptIds.length &&
+    ['ready', 'playing', 'reveal', 'finished'].includes(phase as string) &&
+    (phase === 'playing' ? Number.isFinite(deadline) : deadline === null) &&
+    [found, rejected].every(
+      (lists) => Array.isArray(lists) && lists.length === promptIds.length && lists.every(isTextList),
+    )
+  )
+}
+
+function isStreak(value: unknown): boolean {
+  return (
+    isObject(value) &&
+    isCount(value.current) &&
+    isCount(value.best) &&
+    (value.lastDay === null || isDay(value.lastDay))
+  )
+}
+
+/**
+ * Read saved data without ever crashing. Unusable data gives a fresh start. If
+ * only the game in progress is unusable, the scores and streak are kept.
+ */
 export function load(store: Store): SaveData {
   try {
     const data = JSON.parse(store.getItem(STORAGE_KEY) ?? 'null') as SaveData | null
-    if (data?.version !== STORAGE_VERSION || !data.scores || !data.streak) return emptySave()
+    if (data?.version !== STORAGE_VERSION) return emptySave()
+    if (!isObject(data.scores) || !Object.values(data.scores).every(isCount)) return emptySave()
+    if (!isStreak(data.streak)) return emptySave()
     return { ...data, daily: usableDaily(data.daily) }
   } catch {
     return emptySave()
   }
 }
 
-const isListPer = (lists: unknown, count: number) =>
-  Array.isArray(lists) && lists.length === count && lists.every(Array.isArray)
-
 /** A damaged game in progress is dropped on its own, so it can't take the streak with it. */
 function usableDaily(daily: SaveData['daily']): SaveData['daily'] {
-  const run = daily?.run
-  if (!daily || !run) return null
-  const usable =
-    Array.isArray(run?.promptIds) &&
-    run.promptIds.every((id) => allPrompts.some((prompt) => prompt.id === id)) &&
-    Number.isInteger(run.index) && run.index >= 0 && run.index < run.promptIds.length &&
-    ['ready', 'playing', 'reveal', 'finished'].includes(run.phase) &&
-    (run.phase !== 'playing' || Number.isFinite(run.deadline)) &&
-    isListPer(run.found, run.promptIds.length) &&
-    isListPer(run.rejected, run.promptIds.length)
-  if (!usable) return null
+  if (!daily || !isDaily(daily)) return null
+  const { run } = daily
   // An answer may have been renamed or removed since this was saved.
   const found = run.found.map((words, i) =>
     words.filter((text) => getPrompt(run.promptIds[i]!).answers.some((a) => a.text === text)),

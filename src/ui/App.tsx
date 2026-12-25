@@ -161,7 +161,7 @@ export function App() {
     const stored = load(storage)
     if (isAhead(stored, latest.current.save)) follow(stored)
     const opened = openDaily(latest.current.save, today(), now)
-    if (!opened?.daily) return
+    if (opened.daily?.day !== today()) return
     tabDay(opened.daily.day)
     sounds.start()
     setReview(null)

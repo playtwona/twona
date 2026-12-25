@@ -53,6 +53,11 @@ export function finishPrompt(run: Run, prompt: Prompt, text: string, now: number
   return endPrompt(last.result?.kind === 'hit' ? last.run : run)
 }
 
+/** Every prompt has been played, even if the last reveal is still on screen. */
+export function isOver(run: Run): boolean {
+  return run.phase === 'finished' || (run.phase === 'reveal' && run.index === run.promptIds.length - 1)
+}
+
 export function endPrompt(run: Run): Run {
   return run.phase === 'playing' ? { ...run, phase: 'reveal', deadline: null } : run
 }
@@ -76,7 +81,7 @@ export function guess(
   const result = checkGuess(prompt.answers, already, text)
   if (result.kind === 'miss') return { run: reject(current, text), result }
   if (result.kind !== 'hit') return { run: current, result }
-  const found = current.found.with(current.index, [...already, result.answer.text])
+  const found = current.found.map((list, i) => (i === current.index ? [...list, result.answer.text] : list))
   return { run: { ...current, found }, result }
 }
 
@@ -84,5 +89,5 @@ function reject(run: Run, text: string): Run {
   const list = run.rejected[run.index]!
   const word = text.trim().slice(0, MAX_GUESS_LENGTH)
   if (list.length >= MAX_REJECTED || list.some((old) => normalize(old) === normalize(word))) return run
-  return { ...run, rejected: run.rejected.with(run.index, [...list, word]) }
+  return { ...run, rejected: run.rejected.map((old, i) => (i === run.index ? [...list, word] : old)) }
 }

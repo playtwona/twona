@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { POINTS, PROMPTS_PER_DAY } from '../src/game/config'
 import { allPrompts, getPrompt, schedule } from '../src/game/content'
 import { answerKeys, checkGuess, pluralForms } from '../src/game/matching'
+import { puzzleFor } from '../src/game/puzzles'
 
 describe.each(allPrompts.map((p) => [p.id, p] as const))('prompt %s', (_id, prompt) => {
   const main = prompt.answers.filter((a) => !a.extra)
@@ -44,17 +45,20 @@ describe.each(allPrompts.map((p) => [p.id, p] as const))('prompt %s', (_id, prom
 })
 
 describe('schedule', () => {
-  const everyId = [...schedule.daily.flat(), ...schedule.practice]
+  const days = [...schedule.rotation, ...Object.values(schedule.dated)]
+  const everyId = [...days.flat(), ...schedule.practice]
 
   it('has 7 days and 15 practice prompts, with none used twice', () => {
-    expect(schedule.daily.length).toBeGreaterThanOrEqual(7)
+    // Changing this length would change the puzzle on every later day. Use `dated` instead.
+    expect(schedule.rotation).toHaveLength(7)
+    for (const day of Object.keys(schedule.dated)) expect(puzzleFor(day), day).not.toBeNull()
     expect(schedule.practice.length).toBeGreaterThanOrEqual(15)
     expect(new Set(everyId).size).toBe(everyId.length)
     expect(new Set(allPrompts.map((p) => p.id)).size).toBe(allPrompts.length)
     everyId.forEach(getPrompt)
   })
 
-  it.each(schedule.daily.map((ids, i) => [i + 1, ids] as const))('day %i is well mixed', (_n, ids) => {
+  it.each(days.map((ids, i) => [i + 1, ids] as const))('day %i is well mixed', (_n, ids) => {
     const prompts = ids.map(getPrompt)
     expect(prompts).toHaveLength(PROMPTS_PER_DAY)
     expect(prompts[0]!.difficulty).toBe('easy')

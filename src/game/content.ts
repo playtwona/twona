@@ -4,12 +4,22 @@
  */
 import promptData from '../../content/prompts.json'
 import scheduleData from '../../content/schedule.json'
-import type { Prompt } from './types'
+import type { Day, Prompt } from './types'
 
 export const allPrompts = promptData as Prompt[]
-export const schedule: { daily: string[][]; practice: string[] } = scheduleData
+
+interface Schedule {
+  /** Repeats forever from the first day. Never change its length: every later day would shift. */
+  rotation: string[][]
+  /** New puzzles, by the day they appear. A day listed here replaces that day's repeat. */
+  dated: Record<Day, string[]>
+  practice: string[]
+}
+export const schedule: Schedule = scheduleData
 
 const byId = new Map(allPrompts.map((prompt) => [prompt.id, prompt]))
+
+export const hasPrompt = (id: string) => byId.has(id)
 
 export function getPrompt(id: string): Prompt {
   const prompt = byId.get(id)

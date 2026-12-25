@@ -36,6 +36,6 @@ The end-to-end tests drive the installed Microsoft Edge. Use `BROWSER_CHANNEL=ch
 
 ## Add a puzzle
 1. Add prompts to `content/prompts.json`. Mark fair but obscure answers with `"extra": true`.
-2. Add a list of five ids to `daily` in `content/schedule.json`, easiest first.
+2. In `content/schedule.json`, add five ids to `dated` under a future day, easiest first: `"2027-01-10": ["..."]`. Leave the length of `rotation` alone, because changing it changes the puzzle on every later day.
 3. Run `npm test`, which checks the content rules, then `npm run build`.
 4. Run `python3 scripts/review-sheet.py` to refresh the readable list.
