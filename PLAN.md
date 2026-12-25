@@ -82,6 +82,8 @@ An ad on the results page, a paid archive and unlimited mode, themed packs, and 
 ## Hosting and security (added at the user's request, 2026-12-25)
 Research and recommendations only. Nothing here gets built, signed up for or deployed without the user's OK. Prices were read from web search on 2026-12-25; recheck before committing.
 
+Direction from the user: this is a small project, so use managed, secure services for sign-in and payments and build neither ourselves. Which services is still open.
+
 ### Prototype: a static site with no accounts
 - Recommended host: Cloudflare (Pages, or Workers static assets). Static requests are free and unlimited on the free plan, and server code can be added later on the same platform (100,000 requests a day free, then a $5/month plan).
 - Avoid Vercel's free plan if this might make money: it is limited to non-commercial personal use.
