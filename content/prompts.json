@@ -1,0 +1,7298 @@
+[
+  {
+    "id": "flower-girl",
+    "categoryA": "A flower",
+    "categoryB": "A girl's name",
+    "difficulty": "easy",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Rose",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Lily",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Daisy",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Violet",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Iris",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Poppy",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Jasmine",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Heather",
+        "aliases": [],
+        "points": 3,
+        "note": "Heath plant with small purple flowers"
+      },
+      {
+        "text": "Dahlia",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Marigold",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Petunia",
+        "aliases": [],
+        "points": 3,
+        "note": "Harry Potter's aunt"
+      },
+      {
+        "text": "Magnolia",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Hyacinth",
+        "aliases": [],
+        "points": 3,
+        "note": "Hyacinth Bucket in Keeping Up Appearances"
+      },
+      {
+        "text": "Primrose",
+        "aliases": [],
+        "points": 3,
+        "note": "Prim in The Hunger Games"
+      },
+      {
+        "text": "Veronica",
+        "aliases": [],
+        "points": 3,
+        "note": "Garden flower also called speedwell"
+      },
+      {
+        "text": "Camellia",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Zinnia",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Lavender",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Azalea",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Holly",
+        "aliases": [],
+        "points": 3,
+        "note": "The plant does flower",
+        "extra": true
+      },
+      {
+        "text": "Ivy",
+        "aliases": [],
+        "points": 3,
+        "note": "The plant does flower",
+        "extra": true
+      }
+    ],
+    "leftOut": "Flora (not a flower), Blossom (not a kind of flower), Lotus (rare as a name)"
+  },
+  {
+    "id": "animal-car",
+    "categoryA": "An animal",
+    "categoryB": "A car model",
+    "difficulty": "easy",
+    "coverage": "open",
+    "answers": [
+      {
+        "text": "Jaguar",
+        "aliases": [],
+        "points": 1,
+        "note": "The car is a make rather than a model"
+      },
+      {
+        "text": "Mustang",
+        "aliases": [],
+        "points": 1,
+        "note": "Ford"
+      },
+      {
+        "text": "Beetle",
+        "aliases": [
+          "bug"
+        ],
+        "points": 1,
+        "note": "Volkswagen"
+      },
+      {
+        "text": "Ram",
+        "aliases": [],
+        "points": 1,
+        "note": "Dodge, now Ram trucks"
+      },
+      {
+        "text": "Impala",
+        "aliases": [],
+        "points": 1,
+        "note": "Chevrolet"
+      },
+      {
+        "text": "Viper",
+        "aliases": [],
+        "points": 1,
+        "note": "Dodge"
+      },
+      {
+        "text": "Cobra",
+        "aliases": [],
+        "points": 3,
+        "note": "Shelby"
+      },
+      {
+        "text": "Barracuda",
+        "aliases": [],
+        "points": 3,
+        "note": "Plymouth"
+      },
+      {
+        "text": "Stingray",
+        "aliases": [
+          "sting ray"
+        ],
+        "points": 3,
+        "note": "Chevrolet Corvette Stingray"
+      },
+      {
+        "text": "Bronco",
+        "aliases": [],
+        "points": 3,
+        "note": "Ford"
+      },
+      {
+        "text": "Rabbit",
+        "aliases": [],
+        "points": 3,
+        "note": "Volkswagen"
+      },
+      {
+        "text": "Cougar",
+        "aliases": [],
+        "points": 3,
+        "note": "Mercury"
+      },
+      {
+        "text": "Falcon",
+        "aliases": [],
+        "points": 3,
+        "note": "Ford"
+      },
+      {
+        "text": "Panda",
+        "aliases": [],
+        "points": 3,
+        "note": "Fiat"
+      },
+      {
+        "text": "Roadrunner",
+        "aliases": [
+          "road runner"
+        ],
+        "points": 3,
+        "note": "Plymouth"
+      },
+      {
+        "text": "Fox",
+        "aliases": [],
+        "points": 3,
+        "note": "Volkswagen",
+        "extra": true
+      },
+      {
+        "text": "Pinto",
+        "aliases": [],
+        "points": 3,
+        "note": "Ford; a pinto is a horse with patches",
+        "extra": true
+      },
+      {
+        "text": "Colt",
+        "aliases": [],
+        "points": 3,
+        "note": "Dodge",
+        "extra": true
+      },
+      {
+        "text": "Hornet",
+        "aliases": [],
+        "points": 3,
+        "note": "Hudson and Dodge",
+        "extra": true
+      },
+      {
+        "text": "Lynx",
+        "aliases": [],
+        "points": 3,
+        "note": "Mercury",
+        "extra": true
+      },
+      {
+        "text": "Bobcat",
+        "aliases": [],
+        "points": 3,
+        "note": "Mercury",
+        "extra": true
+      },
+      {
+        "text": "Puma",
+        "aliases": [],
+        "points": 3,
+        "note": "Ford",
+        "extra": true
+      },
+      {
+        "text": "Skylark",
+        "aliases": [],
+        "points": 3,
+        "note": "Buick",
+        "extra": true
+      },
+      {
+        "text": "Sable",
+        "aliases": [],
+        "points": 3,
+        "note": "Mercury",
+        "extra": true
+      },
+      {
+        "text": "Spider",
+        "aliases": [
+          "spyder"
+        ],
+        "points": 3,
+        "note": "Fiat, Alfa Romeo and others",
+        "extra": true
+      },
+      {
+        "text": "Bluebird",
+        "aliases": [],
+        "points": 3,
+        "note": "Nissan",
+        "extra": true
+      },
+      {
+        "text": "Marlin",
+        "aliases": [],
+        "points": 3,
+        "note": "AMC",
+        "extra": true
+      }
+    ],
+    "leftOut": "Thunderbird and Firebird (mythical), Charger (borderline: a war horse), Greyhound (a bus)"
+  },
+  {
+    "id": "candy-space",
+    "categoryA": "A candy or gum",
+    "categoryB": "Something in space",
+    "difficulty": "easy",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Mars",
+        "aliases": [
+          "mars bar"
+        ],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Milky Way",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Starburst",
+        "aliases": [],
+        "points": 1,
+        "note": "A starburst galaxy forms stars very quickly"
+      },
+      {
+        "text": "Orbit",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Eclipse",
+        "aliases": [],
+        "points": 1,
+        "note": "Wrigley's gum"
+      },
+      {
+        "text": "Galaxy",
+        "aliases": [],
+        "points": 3,
+        "note": "UK chocolate, sold elsewhere as Dove"
+      }
+    ],
+    "leftOut": "Moon Pie (nothing in space has that name), Cosmic Brownies, Sky Bar, Astro Pops"
+  },
+  {
+    "id": "myth-brand",
+    "categoryA": "A name from Greek or Roman myth",
+    "categoryB": "A brand",
+    "difficulty": "medium",
+    "coverage": "open",
+    "answers": [
+      {
+        "text": "Nike",
+        "aliases": [],
+        "points": 1,
+        "note": "Goddess of victory"
+      },
+      {
+        "text": "Amazon",
+        "aliases": [
+          "amazons"
+        ],
+        "points": 1,
+        "note": "Warrior women"
+      },
+      {
+        "text": "Pandora",
+        "aliases": [],
+        "points": 1,
+        "note": "Opened the box; jewelry and music brands"
+      },
+      {
+        "text": "Venus",
+        "aliases": [],
+        "points": 1,
+        "note": "Gillette razors"
+      },
+      {
+        "text": "Hermès",
+        "aliases": [
+          "hermes"
+        ],
+        "points": 3,
+        "note": "Messenger god; fashion house"
+      },
+      {
+        "text": "Mars",
+        "aliases": [],
+        "points": 3,
+        "note": "God of war; candy company"
+      },
+      {
+        "text": "Midas",
+        "aliases": [],
+        "points": 3,
+        "note": "Golden touch; car repair"
+      },
+      {
+        "text": "Ajax",
+        "aliases": [],
+        "points": 3,
+        "note": "Hero at Troy; cleanser"
+      },
+      {
+        "text": "Trojan",
+        "aliases": [
+          "trojans"
+        ],
+        "points": 3,
+        "note": "People of Troy; condoms"
+      },
+      {
+        "text": "Olympus",
+        "aliases": [],
+        "points": 3,
+        "note": "Home of the gods; cameras"
+      },
+      {
+        "text": "Saturn",
+        "aliases": [],
+        "points": 3,
+        "note": "Roman god; car maker"
+      },
+      {
+        "text": "Oracle",
+        "aliases": [],
+        "points": 3,
+        "note": "Oracle of Delphi; software"
+      },
+      {
+        "text": "Mercury",
+        "aliases": [],
+        "points": 3,
+        "note": "Messenger god; car maker"
+      },
+      {
+        "text": "Odyssey",
+        "aliases": [],
+        "points": 3,
+        "note": "Homer's epic; Honda minivan"
+      },
+      {
+        "text": "Phoenix",
+        "aliases": [],
+        "points": 3,
+        "note": "Mythical bird; several brands use it"
+      },
+      {
+        "text": "Apollo",
+        "aliases": [],
+        "points": 3,
+        "note": "Tires",
+        "extra": true
+      },
+      {
+        "text": "Vulcan",
+        "aliases": [],
+        "points": 3,
+        "note": "Roman god of fire; cooking ranges",
+        "extra": true
+      },
+      {
+        "text": "Atlas",
+        "aliases": [],
+        "points": 3,
+        "note": "Volkswagen SUV",
+        "extra": true
+      },
+      {
+        "text": "Titan",
+        "aliases": [],
+        "points": 3,
+        "note": "Nissan truck; watches",
+        "extra": true
+      },
+      {
+        "text": "Argos",
+        "aliases": [],
+        "points": 3,
+        "note": "Greek city and Odysseus's dog; UK retailer",
+        "extra": true
+      },
+      {
+        "text": "Hydra",
+        "aliases": [],
+        "points": 3,
+        "note": "Many-headed monster; nightclubs and lighting",
+        "extra": true
+      },
+      {
+        "text": "Triton",
+        "aliases": [],
+        "points": 3,
+        "note": "Sea god; faucets and boats",
+        "extra": true
+      }
+    ],
+    "leftOut": "Versace (its logo is Medusa), Starbucks (its logo is a siren), Dove"
+  },
+  {
+    "id": "capital-name",
+    "categoryA": "A US state capital",
+    "categoryB": "A first name",
+    "difficulty": "easy",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Austin",
+        "aliases": [],
+        "points": 1,
+        "note": "Texas"
+      },
+      {
+        "text": "Jackson",
+        "aliases": [],
+        "points": 1,
+        "note": "Mississippi"
+      },
+      {
+        "text": "Madison",
+        "aliases": [],
+        "points": 1,
+        "note": "Wisconsin"
+      },
+      {
+        "text": "Lincoln",
+        "aliases": [],
+        "points": 1,
+        "note": "Nebraska"
+      },
+      {
+        "text": "Phoenix",
+        "aliases": [],
+        "points": 1,
+        "note": "Arizona"
+      },
+      {
+        "text": "Denver",
+        "aliases": [],
+        "points": 3,
+        "note": "Colorado; singer John Denver, first name Denver Pyle"
+      },
+      {
+        "text": "Helena",
+        "aliases": [],
+        "points": 3,
+        "note": "Montana"
+      },
+      {
+        "text": "Pierre",
+        "aliases": [],
+        "points": 3,
+        "note": "South Dakota"
+      },
+      {
+        "text": "Cheyenne",
+        "aliases": [],
+        "points": 3,
+        "note": "Wyoming"
+      },
+      {
+        "text": "Raleigh",
+        "aliases": [],
+        "points": 3,
+        "note": "North Carolina"
+      },
+      {
+        "text": "Trenton",
+        "aliases": [],
+        "points": 3,
+        "note": "New Jersey"
+      },
+      {
+        "text": "Augusta",
+        "aliases": [],
+        "points": 3,
+        "note": "Maine"
+      },
+      {
+        "text": "Montgomery",
+        "aliases": [],
+        "points": 3,
+        "note": "Alabama; actor Montgomery Clift"
+      },
+      {
+        "text": "Olympia",
+        "aliases": [],
+        "points": 3,
+        "note": "Washington; actor Olympia Dukakis"
+      },
+      {
+        "text": "Boston",
+        "aliases": [],
+        "points": 3,
+        "note": "Massachusetts"
+      },
+      {
+        "text": "Columbus",
+        "aliases": [],
+        "points": 3,
+        "note": "Ohio; director Chris Columbus is a surname",
+        "extra": true
+      },
+      {
+        "text": "Atlanta",
+        "aliases": [],
+        "points": 3,
+        "note": "Georgia",
+        "extra": true
+      },
+      {
+        "text": "Albany",
+        "aliases": [],
+        "points": 3,
+        "note": "New York",
+        "extra": true
+      },
+      {
+        "text": "Salem",
+        "aliases": [],
+        "points": 3,
+        "note": "Oregon",
+        "extra": true
+      }
+    ],
+    "leftOut": "Charleston, Dover, Concord, Juneau (rare as names); Savannah, Charlotte, Dallas and Houston (not capitals)"
+  },
+  {
+    "id": "euro-city-name",
+    "categoryA": "A European city",
+    "categoryB": "A first name",
+    "difficulty": "medium",
+    "coverage": "open",
+    "answers": [
+      {
+        "text": "Paris",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Florence",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "London",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Sofia",
+        "aliases": [
+          "sophia"
+        ],
+        "points": 1,
+        "note": "Bulgaria"
+      },
+      {
+        "text": "Milan",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Vienna",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Verona",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Siena",
+        "aliases": [
+          "sienna"
+        ],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Geneva",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Valencia",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Lourdes",
+        "aliases": [],
+        "points": 3,
+        "note": "France; Madonna's daughter"
+      },
+      {
+        "text": "Nancy",
+        "aliases": [],
+        "points": 3,
+        "note": "City in northeast France"
+      },
+      {
+        "text": "Chester",
+        "aliases": [],
+        "points": 3,
+        "note": "England"
+      },
+      {
+        "text": "Lincoln",
+        "aliases": [],
+        "points": 3,
+        "note": "England"
+      },
+      {
+        "text": "Odesa",
+        "aliases": [
+          "odessa"
+        ],
+        "points": 3,
+        "note": "Ukraine"
+      },
+      {
+        "text": "Bristol",
+        "aliases": [],
+        "points": 3,
+        "note": "England; Bristol Palin",
+        "extra": true
+      },
+      {
+        "text": "Preston",
+        "aliases": [],
+        "points": 3,
+        "note": "England",
+        "extra": true
+      },
+      {
+        "text": "Carlisle",
+        "aliases": [],
+        "points": 3,
+        "note": "England",
+        "extra": true
+      },
+      {
+        "text": "Alba",
+        "aliases": [],
+        "points": 3,
+        "note": "Italy",
+        "extra": true
+      },
+      {
+        "text": "Roma",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Ravenna",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Lorca",
+        "aliases": [],
+        "points": 3,
+        "note": "Spain",
+        "extra": true
+      }
+    ],
+    "leftOut": "Adelaide, Sydney, Victoria (not in Europe); Chelsea (a district)"
+  },
+  {
+    "id": "fruit-color",
+    "categoryA": "A fruit",
+    "categoryB": "A color",
+    "difficulty": "easy",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Orange",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Peach",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Plum",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Lime",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Lemon",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Cherry",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Olive",
+        "aliases": [],
+        "points": 3,
+        "note": "Botanically a fruit"
+      },
+      {
+        "text": "Apricot",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Tangerine",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Raspberry",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Melon",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Cranberry",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Avocado",
+        "aliases": [],
+        "points": 3,
+        "note": "1970s kitchens"
+      },
+      {
+        "text": "Eggplant",
+        "aliases": [
+          "aubergine"
+        ],
+        "points": 3,
+        "note": "Botanically a fruit"
+      },
+      {
+        "text": "Mulberry",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Strawberry",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Blueberry",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Watermelon",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Banana",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Mango",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Persimmon",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Pumpkin",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Tomato",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Grape and Blackberry (borderline paint names)"
+  },
+  {
+    "id": "flower-color",
+    "categoryA": "A flower",
+    "categoryB": "A color",
+    "difficulty": "easy",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Rose",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Violet",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Lavender",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Lilac",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Pink",
+        "aliases": [
+          "pinks"
+        ],
+        "points": 3,
+        "note": "Pinks are a garden flower, related to carnations"
+      },
+      {
+        "text": "Fuchsia",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Periwinkle",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Orchid",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Marigold",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Cornflower",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Goldenrod",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Heliotrope",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Magnolia",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Poppy",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Primrose",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Wisteria",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Amaranth",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Hyacinth",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Thistle",
+        "aliases": [],
+        "points": 3,
+        "note": "A web color",
+        "extra": true
+      },
+      {
+        "text": "Heather",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Iris",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Buttercup",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Carnation",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Indigo (a plant, but not known as a flower), Mauve (French for mallow)"
+  },
+  {
+    "id": "drink-color",
+    "categoryA": "An alcoholic drink",
+    "categoryB": "A color",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Burgundy",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Champagne",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Wine",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Merlot",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Bordeaux",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Claret",
+        "aliases": [],
+        "points": 3,
+        "note": "Red wine from Bordeaux"
+      },
+      {
+        "text": "Chartreuse",
+        "aliases": [],
+        "points": 3,
+        "note": "Liqueur made by monks; the color is named after it"
+      },
+      {
+        "text": "Cognac",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Sangria",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Absinthe",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Rosé",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Whiskey",
+        "aliases": [
+          "whisky"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Brandy",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Bourbon",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Amber (an ale style, not a drink's name), Midori (a brand)"
+  },
+  {
+    "id": "gem-color",
+    "categoryA": "A gemstone",
+    "categoryB": "A color",
+    "difficulty": "easy",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Ruby",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Emerald",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Sapphire",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Turquoise",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Jade",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Amber",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Coral",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Pearl",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Aquamarine",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Amethyst",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Garnet",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Topaz",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Onyx",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Jet",
+        "aliases": [],
+        "points": 3,
+        "note": "Black gemstone, as in jet black"
+      },
+      {
+        "text": "Opal",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Peridot",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Citrine",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Lapis",
+        "aliases": [
+          "lapis lazuli"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Malachite",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Obsidian",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Rose quartz",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Ivory (from animals, not usually called a gem), Gold and Silver (metals)"
+  },
+  {
+    "id": "spice-name",
+    "categoryA": "An herb or spice",
+    "categoryB": "A first name",
+    "difficulty": "easy",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Rosemary",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Basil",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Ginger",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Sage",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Pepper",
+        "aliases": [],
+        "points": 3,
+        "note": "Pepper Potts"
+      },
+      {
+        "text": "Saffron",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Juniper",
+        "aliases": [],
+        "points": 3,
+        "note": "The berries flavor gin"
+      },
+      {
+        "text": "Bay",
+        "aliases": [],
+        "points": 3,
+        "note": "Bay leaf"
+      },
+      {
+        "text": "Rue",
+        "aliases": [],
+        "points": 3,
+        "note": "Bitter herb; Rue McClanahan"
+      },
+      {
+        "text": "Angelica",
+        "aliases": [],
+        "points": 3,
+        "note": "Candied herb; the Rugrats character"
+      },
+      {
+        "text": "Cicely",
+        "aliases": [],
+        "points": 3,
+        "note": "Sweet cicely",
+        "extra": true
+      },
+      {
+        "text": "Anise",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cinnamon",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cayenne",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Marjoram",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Tansy",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Lavender",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Jasmine",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Herb (not itself an herb), Curry (a surname), Dill (Jem and Scout's friend: borderline)"
+  },
+  {
+    "id": "bird-verb",
+    "categoryA": "A bird",
+    "categoryB": "Something you can do",
+    "difficulty": "easy",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Duck",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Swallow",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Crane",
+        "aliases": [],
+        "points": 1,
+        "note": "Crane your neck"
+      },
+      {
+        "text": "Parrot",
+        "aliases": [],
+        "points": 1,
+        "note": "Repeat what someone says"
+      },
+      {
+        "text": "Hawk",
+        "aliases": [],
+        "points": 1,
+        "note": "Sell on the street"
+      },
+      {
+        "text": "Crow",
+        "aliases": [],
+        "points": 3,
+        "note": "Boast"
+      },
+      {
+        "text": "Quail",
+        "aliases": [],
+        "points": 3,
+        "note": "Shrink back in fear"
+      },
+      {
+        "text": "Grouse",
+        "aliases": [],
+        "points": 3,
+        "note": "Complain"
+      },
+      {
+        "text": "Snipe",
+        "aliases": [],
+        "points": 3,
+        "note": "Take shots from afar"
+      },
+      {
+        "text": "Rail",
+        "aliases": [],
+        "points": 3,
+        "note": "Rail against something"
+      },
+      {
+        "text": "Goose",
+        "aliases": [],
+        "points": 3,
+        "note": "Goose the engine"
+      },
+      {
+        "text": "Lark",
+        "aliases": [],
+        "points": 3,
+        "note": "Lark about"
+      },
+      {
+        "text": "Gull",
+        "aliases": [],
+        "points": 3,
+        "note": "Fool someone"
+      },
+      {
+        "text": "Chicken",
+        "aliases": [],
+        "points": 3,
+        "note": "Chicken out"
+      },
+      {
+        "text": "Kite",
+        "aliases": [],
+        "points": 3,
+        "note": "Kite a check"
+      },
+      {
+        "text": "Knot",
+        "aliases": [],
+        "points": 3,
+        "note": "A shorebird",
+        "extra": true
+      },
+      {
+        "text": "Ruff",
+        "aliases": [],
+        "points": 3,
+        "note": "A shorebird; to trump in cards",
+        "extra": true
+      },
+      {
+        "text": "Cock",
+        "aliases": [],
+        "points": 3,
+        "note": "Tilt your head",
+        "extra": true
+      },
+      {
+        "text": "Raven",
+        "aliases": [],
+        "points": 3,
+        "note": "Eat greedily",
+        "extra": true
+      },
+      {
+        "text": "Fowl",
+        "aliases": [],
+        "points": 3,
+        "note": "Hunt birds",
+        "extra": true
+      }
+    ],
+    "leftOut": "Swift (not a verb), Turkey, Pigeon"
+  },
+  {
+    "id": "farm-verb",
+    "categoryA": "A farm animal",
+    "categoryB": "Something you can do",
+    "difficulty": "easy",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Duck",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Ram",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Hog",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Horse",
+        "aliases": [],
+        "points": 1,
+        "note": "Horse around"
+      },
+      {
+        "text": "Pig",
+        "aliases": [],
+        "points": 1,
+        "note": "Pig out"
+      },
+      {
+        "text": "Chicken",
+        "aliases": [],
+        "points": 1,
+        "note": "Chicken out"
+      },
+      {
+        "text": "Dog",
+        "aliases": [],
+        "points": 1,
+        "note": "Dog someone's steps"
+      },
+      {
+        "text": "Goose",
+        "aliases": [],
+        "points": 3,
+        "note": "Goose the engine"
+      },
+      {
+        "text": "Cow",
+        "aliases": [],
+        "points": 3,
+        "note": "Intimidate"
+      },
+      {
+        "text": "Kid",
+        "aliases": [],
+        "points": 3,
+        "note": "A young goat; to joke"
+      },
+      {
+        "text": "Steer",
+        "aliases": [],
+        "points": 3,
+        "note": "A castrated bull"
+      },
+      {
+        "text": "Buck",
+        "aliases": [],
+        "points": 3,
+        "note": "Buck the trend"
+      },
+      {
+        "text": "Bull",
+        "aliases": [],
+        "points": 3,
+        "note": "Bull your way through"
+      },
+      {
+        "text": "Lamb",
+        "aliases": [],
+        "points": 3,
+        "note": "Ewes lamb in spring"
+      },
+      {
+        "text": "Cock",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Rabbit",
+        "aliases": [],
+        "points": 3,
+        "note": "Rabbit on",
+        "extra": true
+      },
+      {
+        "text": "Foal",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Calf (the verb is calve), Goat, Sheep, Turkey"
+  },
+  {
+    "id": "fish-verb",
+    "categoryA": "A fish or sea creature",
+    "categoryB": "Something you can do",
+    "difficulty": "medium",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Perch",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Skate",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Flounder",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Carp",
+        "aliases": [],
+        "points": 1,
+        "note": "Complain"
+      },
+      {
+        "text": "Smelt",
+        "aliases": [],
+        "points": 3,
+        "note": "Melt metal from ore"
+      },
+      {
+        "text": "Char",
+        "aliases": [],
+        "points": 3,
+        "note": "Burn; a cold-water fish"
+      },
+      {
+        "text": "Drum",
+        "aliases": [],
+        "points": 3,
+        "note": "Fish named for the sound it makes"
+      },
+      {
+        "text": "Grunt",
+        "aliases": [],
+        "points": 3,
+        "note": "Fish named for the sound it makes"
+      },
+      {
+        "text": "Dab",
+        "aliases": [],
+        "points": 3,
+        "note": "A flatfish"
+      },
+      {
+        "text": "Sole",
+        "aliases": [],
+        "points": 3,
+        "note": "Sole a shoe"
+      },
+      {
+        "text": "Shark",
+        "aliases": [],
+        "points": 3,
+        "note": "Shark someone at pool"
+      },
+      {
+        "text": "Clam",
+        "aliases": [],
+        "points": 3,
+        "note": "Clam up"
+      },
+      {
+        "text": "Crab",
+        "aliases": [],
+        "points": 3,
+        "note": "Complain"
+      },
+      {
+        "text": "Seal",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Whale",
+        "aliases": [],
+        "points": 3,
+        "note": "Whale on someone"
+      },
+      {
+        "text": "Sponge",
+        "aliases": [],
+        "points": 3,
+        "note": "A living sea creature",
+        "extra": true
+      },
+      {
+        "text": "Cod",
+        "aliases": [],
+        "points": 3,
+        "note": "British slang for hoax",
+        "extra": true
+      }
+    ],
+    "leftOut": "Bass, Pike, Ray, Angel; Mussel (the verb is muscle); Fluke (barely a verb)"
+  },
+  {
+    "id": "shoe-body",
+    "categoryA": "A part of a shoe",
+    "categoryB": "A part of the body",
+    "difficulty": "medium",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Tongue",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Heel",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Sole",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Toe",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Arch",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Ankle",
+        "aliases": [],
+        "points": 3,
+        "note": "The collar area of a boot"
+      },
+      {
+        "text": "Shank",
+        "aliases": [],
+        "points": 3,
+        "note": "Stiff strip in the sole; the lower leg"
+      },
+      {
+        "text": "Instep",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Ball",
+        "aliases": [],
+        "points": 3,
+        "note": "Ball of the foot",
+        "extra": true
+      },
+      {
+        "text": "Throat",
+        "aliases": [],
+        "points": 3,
+        "note": "Where the laces start",
+        "extra": true
+      },
+      {
+        "text": "Waist",
+        "aliases": [],
+        "points": 3,
+        "note": "Narrow middle of the sole",
+        "extra": true
+      }
+    ],
+    "leftOut": "Eye (a shoe has eyelets), Upper, Foxing"
+  },
+  {
+    "id": "plant-body",
+    "categoryA": "A part of a plant",
+    "categoryB": "A part of the body",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Trunk",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Limb",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Root",
+        "aliases": [],
+        "points": 1,
+        "note": "Roots of teeth and hair"
+      },
+      {
+        "text": "Skin",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Heart",
+        "aliases": [],
+        "points": 1,
+        "note": "Artichoke or celery"
+      },
+      {
+        "text": "Ear",
+        "aliases": [],
+        "points": 3,
+        "note": "Corn"
+      },
+      {
+        "text": "Head",
+        "aliases": [],
+        "points": 3,
+        "note": "Lettuce or cabbage"
+      },
+      {
+        "text": "Eye",
+        "aliases": [],
+        "points": 3,
+        "note": "Potato"
+      },
+      {
+        "text": "Crown",
+        "aliases": [],
+        "points": 3,
+        "note": "Top of a tree; top of the head"
+      },
+      {
+        "text": "Flesh",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Vein",
+        "aliases": [],
+        "points": 3,
+        "note": "In a leaf"
+      },
+      {
+        "text": "Knee",
+        "aliases": [],
+        "points": 3,
+        "note": "Cypress knees stick up from the water"
+      },
+      {
+        "text": "Spine",
+        "aliases": [],
+        "points": 3,
+        "note": "Cactus"
+      },
+      {
+        "text": "Rib",
+        "aliases": [],
+        "points": 3,
+        "note": "Celery; the main vein of a leaf"
+      },
+      {
+        "text": "Ovary",
+        "aliases": [],
+        "points": 3,
+        "note": "Where the seeds form"
+      },
+      {
+        "text": "Lip",
+        "aliases": [],
+        "points": 3,
+        "note": "Orchid",
+        "extra": true
+      },
+      {
+        "text": "Throat",
+        "aliases": [],
+        "points": 3,
+        "note": "The inside of a tubular flower",
+        "extra": true
+      },
+      {
+        "text": "Beard",
+        "aliases": [],
+        "points": 3,
+        "note": "Wheat or iris",
+        "extra": true
+      },
+      {
+        "text": "Follicle",
+        "aliases": [],
+        "points": 3,
+        "note": "A type of seed pod",
+        "extra": true
+      },
+      {
+        "text": "Hair",
+        "aliases": [],
+        "points": 3,
+        "note": "Root hairs",
+        "extra": true
+      },
+      {
+        "text": "Finger",
+        "aliases": [],
+        "points": 3,
+        "note": "A single banana",
+        "extra": true
+      },
+      {
+        "text": "Hand",
+        "aliases": [],
+        "points": 3,
+        "note": "A bunch of bananas",
+        "extra": true
+      }
+    ],
+    "leftOut": "Palm (a whole tree), Stem (the brain stem is two words), Bulb"
+  },
+  {
+    "id": "wear-verb",
+    "categoryA": "Something you wear",
+    "categoryB": "Something you can do",
+    "difficulty": "easy",
+    "coverage": "open",
+    "answers": [
+      {
+        "text": "Tie",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Belt",
+        "aliases": [],
+        "points": 1,
+        "note": "Hit hard, or sing loudly"
+      },
+      {
+        "text": "Dress",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Suit",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Boot",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Coat",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Cap",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Sock",
+        "aliases": [],
+        "points": 3,
+        "note": "Punch"
+      },
+      {
+        "text": "Slip",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Skirt",
+        "aliases": [],
+        "points": 3,
+        "note": "Go around the edge"
+      },
+      {
+        "text": "Pants",
+        "aliases": [
+          "pant"
+        ],
+        "points": 3,
+        "note": "What a hot dog does"
+      },
+      {
+        "text": "Vest",
+        "aliases": [],
+        "points": 3,
+        "note": "What stock options do"
+      },
+      {
+        "text": "Cloak",
+        "aliases": [],
+        "points": 3,
+        "note": "Hide"
+      },
+      {
+        "text": "Collar",
+        "aliases": [],
+        "points": 3,
+        "note": "Catch"
+      },
+      {
+        "text": "Mask",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Veil",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Shoe",
+        "aliases": [],
+        "points": 3,
+        "note": "Shoe a horse",
+        "extra": true
+      },
+      {
+        "text": "Ring",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cuff",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Hood",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Jacket",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Robe",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Crown",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Pin",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Watch",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Patch",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Glove",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Stocking",
+        "aliases": [],
+        "points": 3,
+        "note": "Stocking the shelves",
+        "extra": true
+      }
+    ],
+    "leftOut": "Sweater, Shirt, Hat (not verbs)"
+  },
+  {
+    "id": "wear-place",
+    "categoryA": "Something you wear",
+    "categoryB": "A place on the map",
+    "difficulty": "hard",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Jersey",
+        "aliases": [],
+        "points": 1,
+        "note": "Channel Island"
+      },
+      {
+        "text": "Bikini",
+        "aliases": [],
+        "points": 1,
+        "note": "Bikini Atoll in the Pacific"
+      },
+      {
+        "text": "Bermudas",
+        "aliases": [
+          "bermuda",
+          "bermuda shorts"
+        ],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Capris",
+        "aliases": [
+          "capri",
+          "capri pants"
+        ],
+        "points": 1,
+        "note": "Italian island"
+      },
+      {
+        "text": "Panama",
+        "aliases": [
+          "panama hat"
+        ],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Tuxedo",
+        "aliases": [],
+        "points": 3,
+        "note": "Town in New York"
+      },
+      {
+        "text": "Cardigan",
+        "aliases": [],
+        "points": 3,
+        "note": "Town in Wales; the garment comes from the Earl of Cardigan"
+      },
+      {
+        "text": "Ascot",
+        "aliases": [],
+        "points": 3,
+        "note": "English town with the races"
+      },
+      {
+        "text": "Fez",
+        "aliases": [],
+        "points": 3,
+        "note": "City in Morocco"
+      },
+      {
+        "text": "Balaclava",
+        "aliases": [],
+        "points": 3,
+        "note": "Balaklava in Crimea"
+      },
+      {
+        "text": "Oxfords",
+        "aliases": [
+          "oxford"
+        ],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Derby",
+        "aliases": [
+          "derbies"
+        ],
+        "points": 3,
+        "note": "Hat, shoe and English city"
+      },
+      {
+        "text": "Jodhpurs",
+        "aliases": [
+          "jodhpur"
+        ],
+        "points": 3,
+        "note": "City in India",
+        "extra": true
+      },
+      {
+        "text": "Homburg",
+        "aliases": [],
+        "points": 3,
+        "note": "German spa town",
+        "extra": true
+      },
+      {
+        "text": "Ulster",
+        "aliases": [],
+        "points": 3,
+        "note": "An overcoat",
+        "extra": true
+      },
+      {
+        "text": "Guernsey",
+        "aliases": [],
+        "points": 3,
+        "note": "A sweater",
+        "extra": true
+      },
+      {
+        "text": "Inverness",
+        "aliases": [],
+        "points": 3,
+        "note": "A caped coat",
+        "extra": true
+      },
+      {
+        "text": "Chelsea",
+        "aliases": [
+          "chelsea boots",
+          "chelseas"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Denim (\"de Nîmes\", but not the same name), Cashmere (Kashmir is spelled differently)"
+  },
+  {
+    "id": "cheese-place",
+    "categoryA": "A cheese",
+    "categoryB": "A place on the map",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Cheddar",
+        "aliases": [],
+        "points": 1,
+        "note": "Village in England"
+      },
+      {
+        "text": "Brie",
+        "aliases": [],
+        "points": 1,
+        "note": "Region of France"
+      },
+      {
+        "text": "Gouda",
+        "aliases": [],
+        "points": 1,
+        "note": "Dutch city"
+      },
+      {
+        "text": "Philadelphia",
+        "aliases": [],
+        "points": 1,
+        "note": "The cream cheese"
+      },
+      {
+        "text": "Edam",
+        "aliases": [],
+        "points": 3,
+        "note": "Dutch town"
+      },
+      {
+        "text": "Stilton",
+        "aliases": [],
+        "points": 3,
+        "note": "Village in England"
+      },
+      {
+        "text": "Gruyère",
+        "aliases": [
+          "gruyere"
+        ],
+        "points": 3,
+        "note": "Swiss district and town (Gruyères)"
+      },
+      {
+        "text": "Colby",
+        "aliases": [],
+        "points": 3,
+        "note": "Town in Wisconsin"
+      },
+      {
+        "text": "Camembert",
+        "aliases": [],
+        "points": 3,
+        "note": "Village in France"
+      },
+      {
+        "text": "Roquefort",
+        "aliases": [],
+        "points": 3,
+        "note": "Village in France"
+      },
+      {
+        "text": "Gorgonzola",
+        "aliases": [],
+        "points": 3,
+        "note": "Town near Milan"
+      },
+      {
+        "text": "Asiago",
+        "aliases": [],
+        "points": 3,
+        "note": "Town in Italy"
+      },
+      {
+        "text": "Cotija",
+        "aliases": [],
+        "points": 3,
+        "note": "Town in Mexico"
+      },
+      {
+        "text": "Oaxaca",
+        "aliases": [],
+        "points": 3,
+        "note": "Mexican state and city"
+      },
+      {
+        "text": "Muenster",
+        "aliases": [
+          "munster"
+        ],
+        "points": 3,
+        "note": "Town in France",
+        "extra": true
+      },
+      {
+        "text": "Cheshire",
+        "aliases": [],
+        "points": 3,
+        "note": "English county",
+        "extra": true
+      },
+      {
+        "text": "Lancashire",
+        "aliases": [],
+        "points": 3,
+        "note": "English county",
+        "extra": true
+      },
+      {
+        "text": "Gloucester",
+        "aliases": [
+          "double gloucester"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Wensleydale",
+        "aliases": [],
+        "points": 3,
+        "note": "Valley in England",
+        "extra": true
+      },
+      {
+        "text": "Emmental",
+        "aliases": [
+          "emmentaler"
+        ],
+        "points": 3,
+        "note": "Valley in Switzerland",
+        "extra": true
+      },
+      {
+        "text": "Neufchâtel",
+        "aliases": [],
+        "points": 3,
+        "note": "Town in France",
+        "extra": true
+      }
+    ],
+    "leftOut": "Swiss, American, Parmesan, Limburger, Monterey Jack (not the same as the place name); Havarti (named after a farm)"
+  },
+  {
+    "id": "drink-place",
+    "categoryA": "A drink",
+    "categoryB": "A place on the map",
+    "difficulty": "medium",
+    "coverage": "open",
+    "answers": [
+      {
+        "text": "Champagne",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Burgundy",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Bordeaux",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Manhattan",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Java",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Fiji",
+        "aliases": [],
+        "points": 1,
+        "note": "The bottled water"
+      },
+      {
+        "text": "Bourbon",
+        "aliases": [],
+        "points": 3,
+        "note": "County in Kentucky"
+      },
+      {
+        "text": "Cognac",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Tequila",
+        "aliases": [],
+        "points": 3,
+        "note": "Town in Mexico"
+      },
+      {
+        "text": "Mocha",
+        "aliases": [],
+        "points": 3,
+        "note": "Port in Yemen"
+      },
+      {
+        "text": "Evian",
+        "aliases": [],
+        "points": 3,
+        "note": "French spa town"
+      },
+      {
+        "text": "Madeira",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Chablis",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Margarita",
+        "aliases": [],
+        "points": 3,
+        "note": "Island in Venezuela"
+      },
+      {
+        "text": "Daiquiri",
+        "aliases": [],
+        "points": 3,
+        "note": "Village near Santiago de Cuba"
+      },
+      {
+        "text": "Rioja",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Chianti",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Marsala",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Beaujolais",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Sancerre",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Asti",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Barolo",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Curaçao",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Darjeeling",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Assam",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Ceylon",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Sumatra",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Kona",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Islay",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Corona",
+        "aliases": [],
+        "points": 3,
+        "note": "City in California",
+        "extra": true
+      },
+      {
+        "text": "Vichy",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Poland Spring",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Long Island, Singapore (the drinks have longer names); Port, Scotch, Pilsner (not the place name)"
+  },
+  {
+    "id": "dog-place",
+    "categoryA": "A dog breed",
+    "categoryB": "A place on the map",
+    "difficulty": "medium",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Labrador",
+        "aliases": [
+          "labrador retriever"
+        ],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Chihuahua",
+        "aliases": [],
+        "points": 1,
+        "note": "Mexican state"
+      },
+      {
+        "text": "Newfoundland",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Akita",
+        "aliases": [],
+        "points": 3,
+        "note": "City in Japan"
+      },
+      {
+        "text": "Airedale",
+        "aliases": [
+          "airedale terrier"
+        ],
+        "points": 3,
+        "note": "Valley in Yorkshire"
+      },
+      {
+        "text": "Brittany",
+        "aliases": [
+          "brittany spaniel"
+        ],
+        "points": 3,
+        "note": "Region of France"
+      },
+      {
+        "text": "Cardigan",
+        "aliases": [
+          "cardigan corgi",
+          "cardigan welsh corgi"
+        ],
+        "points": 3,
+        "note": "Town in Wales",
+        "extra": true
+      },
+      {
+        "text": "Catahoula",
+        "aliases": [
+          "catahoula leopard dog"
+        ],
+        "points": 3,
+        "note": "Parish in Louisiana",
+        "extra": true
+      },
+      {
+        "text": "Tosa",
+        "aliases": [],
+        "points": 3,
+        "note": "Old province in Japan",
+        "extra": true
+      }
+    ],
+    "leftOut": "Dalmatian, Rottweiler, Maltese, Pomeranian, Pekingese, Havanese (not the same as the place name)"
+  },
+  {
+    "id": "baseball-kitchen",
+    "categoryA": "Something in baseball",
+    "categoryB": "Something in a kitchen",
+    "difficulty": "medium",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Plate",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Pitcher",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Batter",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Mitt",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Glove",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Cup",
+        "aliases": [],
+        "points": 3,
+        "note": "Protective gear"
+      },
+      {
+        "text": "Slider",
+        "aliases": [],
+        "points": 3,
+        "note": "A pitch; a small burger"
+      },
+      {
+        "text": "Cutter",
+        "aliases": [],
+        "points": 3,
+        "note": "A pitch; a cookie cutter"
+      },
+      {
+        "text": "Pickle",
+        "aliases": [],
+        "points": 3,
+        "note": "Caught between two bases"
+      },
+      {
+        "text": "Dish",
+        "aliases": [],
+        "points": 3,
+        "note": "Slang for home plate"
+      },
+      {
+        "text": "Fly",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Bag",
+        "aliases": [],
+        "points": 3,
+        "note": "Slang for a base",
+        "extra": true
+      },
+      {
+        "text": "Basket",
+        "aliases": [],
+        "points": 3,
+        "note": "A basket catch",
+        "extra": true
+      },
+      {
+        "text": "Can",
+        "aliases": [],
+        "points": 3,
+        "note": "An easy fly ball is a \"can of corn\"",
+        "extra": true
+      }
+    ],
+    "leftOut": "Bunt (the pan is a Bundt), Fork (the pitch is a forkball), Strainer"
+  },
+  {
+    "id": "kitchen-verb",
+    "categoryA": "Something in a kitchen",
+    "categoryB": "Something you can do",
+    "difficulty": "medium",
+    "coverage": "open",
+    "answers": [
+      {
+        "text": "Sink",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Can",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Pan",
+        "aliases": [],
+        "points": 1,
+        "note": "Criticize"
+      },
+      {
+        "text": "Grill",
+        "aliases": [],
+        "points": 1,
+        "note": "Question hard"
+      },
+      {
+        "text": "Plate",
+        "aliases": [],
+        "points": 1,
+        "note": "Plate the food"
+      },
+      {
+        "text": "Counter",
+        "aliases": [],
+        "points": 3,
+        "note": "Argue back"
+      },
+      {
+        "text": "Table",
+        "aliases": [],
+        "points": 3,
+        "note": "Table a motion"
+      },
+      {
+        "text": "Range",
+        "aliases": [],
+        "points": 3,
+        "note": "Range from A to Z"
+      },
+      {
+        "text": "Foil",
+        "aliases": [],
+        "points": 3,
+        "note": "Spoil a plan"
+      },
+      {
+        "text": "Jar",
+        "aliases": [],
+        "points": 3,
+        "note": "Shake up"
+      },
+      {
+        "text": "Mug",
+        "aliases": [],
+        "points": 3,
+        "note": "Rob"
+      },
+      {
+        "text": "Spoon",
+        "aliases": [],
+        "points": 3,
+        "note": "Cuddle"
+      },
+      {
+        "text": "Fork",
+        "aliases": [],
+        "points": 3,
+        "note": "Fork over the cash"
+      },
+      {
+        "text": "Pot",
+        "aliases": [],
+        "points": 3,
+        "note": "Pot a plant"
+      },
+      {
+        "text": "Dish",
+        "aliases": [],
+        "points": 3,
+        "note": "Gossip"
+      },
+      {
+        "text": "Whisk",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cup",
+        "aliases": [],
+        "points": 3,
+        "note": "Cup your hands",
+        "extra": true
+      },
+      {
+        "text": "Skewer",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Sponge",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Knife",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Rack",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Mop",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Peel",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Scale",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Ladle",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Bowl",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cook",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Tap",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Bin",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cover",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Toaster, Blender, Fridge (not verbs); Whine, Stove"
+  },
+  {
+    "id": "food-money",
+    "categoryA": "A food",
+    "categoryB": "Slang for money",
+    "difficulty": "easy",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Bread",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Dough",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Cheddar",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Cheese",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Bacon",
+        "aliases": [],
+        "points": 1,
+        "note": "Bring home the bacon"
+      },
+      {
+        "text": "Clams",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Lettuce",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Cabbage",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Peanuts",
+        "aliases": [],
+        "points": 3,
+        "note": "A tiny amount"
+      },
+      {
+        "text": "Gravy",
+        "aliases": [],
+        "points": 3,
+        "note": "Easy extra money"
+      },
+      {
+        "text": "Cake",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Kale",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Beans",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Sugar",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Bucks (deer, not venison), Bones, Scratch, Moolah (not foods); Chips (couldn't confirm it as money slang)"
+  },
+  {
+    "id": "food-insult",
+    "categoryA": "A food",
+    "categoryB": "A name you'd call someone annoying or silly",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Nut",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Chicken",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Turkey",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Wiener",
+        "aliases": [
+          "weiner"
+        ],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Shrimp",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Ham",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Crab",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Meatball",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Crumb",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Donut",
+        "aliases": [
+          "doughnut"
+        ],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Noodle",
+        "aliases": [],
+        "points": 3,
+        "note": "Old word for a fool"
+      },
+      {
+        "text": "Weenie",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Snail",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Butterball",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cheeseball",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Goose",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Lemon",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Prune",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Left out on purpose because they are slurs or could hurt: Cracker, Fruitcake, Tart, Vegetable, Coconut, Banana"
+  },
+  {
+    "id": "food-endearment",
+    "categoryA": "A food",
+    "categoryB": "A pet name for someone you love",
+    "difficulty": "easy",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Honey",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Sugar",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Pumpkin",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Cupcake",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Muffin",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Dumpling",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Pudding",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Cookie",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Lamb",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Peach",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Sweet pea",
+        "aliases": [],
+        "points": 3,
+        "note": "Sweet peas are garden peas, too"
+      },
+      {
+        "text": "Bean",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Duck",
+        "aliases": [],
+        "points": 3,
+        "note": "English Midlands",
+        "extra": true
+      },
+      {
+        "text": "Cabbage",
+        "aliases": [],
+        "points": 3,
+        "note": "French \"mon chou\"",
+        "extra": true
+      },
+      {
+        "text": "Pickle",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Peanut",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Candy",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Treacle",
+        "aliases": [],
+        "points": 3,
+        "note": "Cockney",
+        "extra": true
+      },
+      {
+        "text": "Tater tot",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Sweet potato",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cinnamon",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Sweetie pie, Cutie pie, Sweetheart (not foods)"
+  },
+  {
+    "id": "food-man",
+    "categoryA": "A food",
+    "categoryB": "A man's name",
+    "difficulty": "hard",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Frank",
+        "aliases": [],
+        "points": 1,
+        "note": "Short for frankfurter"
+      },
+      {
+        "text": "Basil",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Jack",
+        "aliases": [],
+        "points": 1,
+        "note": "Monterey Jack"
+      },
+      {
+        "text": "Chuck",
+        "aliases": [],
+        "points": 3,
+        "note": "Ground chuck"
+      },
+      {
+        "text": "Stew",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Herb",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Graham",
+        "aliases": [],
+        "points": 3,
+        "note": "Graham cracker"
+      },
+      {
+        "text": "Mac",
+        "aliases": [],
+        "points": 3,
+        "note": "Mac and cheese"
+      },
+      {
+        "text": "Chip",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Reuben",
+        "aliases": [],
+        "points": 3,
+        "note": "The sandwich"
+      },
+      {
+        "text": "Caesar",
+        "aliases": [],
+        "points": 3,
+        "note": "The salad"
+      },
+      {
+        "text": "Colby",
+        "aliases": [],
+        "points": 3,
+        "note": "The cheese"
+      },
+      {
+        "text": "Alfredo",
+        "aliases": [],
+        "points": 3,
+        "note": "The sauce"
+      },
+      {
+        "text": "Cobb",
+        "aliases": [],
+        "points": 3,
+        "note": "The salad",
+        "extra": true
+      },
+      {
+        "text": "Benedict",
+        "aliases": [],
+        "points": 3,
+        "note": "Eggs Benedict",
+        "extra": true
+      },
+      {
+        "text": "Link",
+        "aliases": [],
+        "points": 3,
+        "note": "Sausage link",
+        "extra": true
+      },
+      {
+        "text": "Pat",
+        "aliases": [],
+        "points": 3,
+        "note": "A pat of butter",
+        "extra": true
+      },
+      {
+        "text": "Dill",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Rye",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cole",
+        "aliases": [],
+        "points": 3,
+        "note": "Old word for cabbage, as in coleslaw",
+        "extra": true
+      },
+      {
+        "text": "Napoleon",
+        "aliases": [],
+        "points": 3,
+        "note": "The pastry",
+        "extra": true
+      },
+      {
+        "text": "Romano",
+        "aliases": [],
+        "points": 3,
+        "note": "The cheese",
+        "extra": true
+      },
+      {
+        "text": "Kale",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Ham",
+        "aliases": [],
+        "points": 3,
+        "note": "Noah's son",
+        "extra": true
+      }
+    ],
+    "leftOut": "Curry (a surname), Baby Ruth (a full brand name), Sloppy Joe"
+  },
+  {
+    "id": "food-woman",
+    "categoryA": "A food",
+    "categoryB": "A woman's name",
+    "difficulty": "easy",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Olive",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Candy",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Honey",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Ginger",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Rosemary",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Cherry",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Brie",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Patty",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Apple",
+        "aliases": [],
+        "points": 3,
+        "note": "Gwyneth Paltrow's daughter"
+      },
+      {
+        "text": "Clementine",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Charlotte",
+        "aliases": [],
+        "points": 3,
+        "note": "A molded dessert"
+      },
+      {
+        "text": "Madeleine",
+        "aliases": [
+          "madeline"
+        ],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Margherita",
+        "aliases": [
+          "margarita"
+        ],
+        "points": 3,
+        "note": "The pizza"
+      },
+      {
+        "text": "Pepper",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Saffron",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Sage",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Plum",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Peaches",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Melba",
+        "aliases": [],
+        "points": 3,
+        "note": "Melba toast",
+        "extra": true
+      },
+      {
+        "text": "Suzette",
+        "aliases": [],
+        "points": 3,
+        "note": "Crêpes Suzette",
+        "extra": true
+      },
+      {
+        "text": "Cookie",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Anise",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Nori",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cinnamon",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Berry",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Sherry and Brandy (drinks), Kit Kat"
+  },
+  {
+    "id": "band-place",
+    "categoryA": "A band",
+    "categoryB": "A place on the map",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Boston",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Chicago",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Kansas",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Alabama",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "America",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Asia",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Europe",
+        "aliases": [],
+        "points": 3,
+        "note": "The Final Countdown"
+      },
+      {
+        "text": "Berlin",
+        "aliases": [],
+        "points": 3,
+        "note": "Take My Breath Away"
+      },
+      {
+        "text": "Texas",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Phoenix",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Japan",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Nazareth",
+        "aliases": [],
+        "points": 3,
+        "note": "Love Hurts"
+      },
+      {
+        "text": "Beirut",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Orleans",
+        "aliases": [],
+        "points": 3,
+        "note": "Still the One",
+        "extra": true
+      },
+      {
+        "text": "Calexico",
+        "aliases": [],
+        "points": 3,
+        "note": "Town in California",
+        "extra": true
+      },
+      {
+        "text": "Bastille",
+        "aliases": [],
+        "points": 3,
+        "note": "The Paris square",
+        "extra": true
+      },
+      {
+        "text": "Paris",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Of Montreal, Manchester Orchestra, Black Oak Arkansas (longer names); Cypress Hill (a street)"
+  },
+  {
+    "id": "movie-place",
+    "categoryA": "A movie",
+    "categoryB": "A place on the map",
+    "difficulty": "medium",
+    "coverage": "open",
+    "answers": [
+      {
+        "text": "Casablanca",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Chicago",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Madagascar",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Fargo",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Troy",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Philadelphia",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Dunkirk",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Rio",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Selma",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Munich",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Brooklyn",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Nebraska",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Australia",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Tombstone",
+        "aliases": [],
+        "points": 3,
+        "note": "Town in Arizona"
+      },
+      {
+        "text": "Chinatown",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Notting Hill",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Nashville",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Manhattan",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Belfast",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Roma",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Oklahoma",
+        "aliases": [
+          "oklahoma!"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Gettysburg",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Waterloo",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Pompeii",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Lincoln",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Amityville",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Hawaii",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Sahara",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Kandahar",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Elizabethtown",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Hollywood",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Roswell",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cuba",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Paris, Texas (borderline and lovely), Atlantis, Wakanda (not real)"
+  },
+  {
+    "id": "car-sky",
+    "categoryA": "A car",
+    "categoryB": "Something in the sky or astronomy",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Eclipse",
+        "aliases": [],
+        "points": 1,
+        "note": "Mitsubishi"
+      },
+      {
+        "text": "Saturn",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Mercury",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Taurus",
+        "aliases": [],
+        "points": 1,
+        "note": "Ford; constellation"
+      },
+      {
+        "text": "Galaxy",
+        "aliases": [
+          "galaxie"
+        ],
+        "points": 1,
+        "note": "Ford"
+      },
+      {
+        "text": "Equinox",
+        "aliases": [],
+        "points": 3,
+        "note": "Chevrolet"
+      },
+      {
+        "text": "Solstice",
+        "aliases": [],
+        "points": 3,
+        "note": "Pontiac"
+      },
+      {
+        "text": "Nova",
+        "aliases": [],
+        "points": 3,
+        "note": "Chevrolet"
+      },
+      {
+        "text": "Vega",
+        "aliases": [],
+        "points": 3,
+        "note": "Chevrolet; bright star"
+      },
+      {
+        "text": "Comet",
+        "aliases": [],
+        "points": 3,
+        "note": "Mercury"
+      },
+      {
+        "text": "Aurora",
+        "aliases": [],
+        "points": 3,
+        "note": "Oldsmobile"
+      },
+      {
+        "text": "Stratus",
+        "aliases": [],
+        "points": 3,
+        "note": "Dodge; low cloud"
+      },
+      {
+        "text": "Cirrus",
+        "aliases": [],
+        "points": 3,
+        "note": "Chrysler; high cloud"
+      },
+      {
+        "text": "Pulsar",
+        "aliases": [],
+        "points": 3,
+        "note": "Nissan"
+      },
+      {
+        "text": "Aries",
+        "aliases": [],
+        "points": 3,
+        "note": "Dodge; constellation"
+      },
+      {
+        "text": "Orion",
+        "aliases": [],
+        "points": 3,
+        "note": "Ford of Europe",
+        "extra": true
+      },
+      {
+        "text": "Corona",
+        "aliases": [],
+        "points": 3,
+        "note": "Toyota; the sun's outer layer",
+        "extra": true
+      },
+      {
+        "text": "Meteor",
+        "aliases": [],
+        "points": 3,
+        "note": "Mercury",
+        "extra": true
+      },
+      {
+        "text": "Subaru",
+        "aliases": [],
+        "points": 3,
+        "note": "Japanese name for the Pleiades",
+        "extra": true
+      }
+    ],
+    "leftOut": "Tesla (a person), Astro and Starlet (not things in the sky), Eos (a goddess), Sunbird, Thunderbird"
+  },
+  {
+    "id": "suv-place",
+    "categoryA": "An SUV or pickup",
+    "categoryB": "A real place",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Tahoe",
+        "aliases": [],
+        "points": 1,
+        "note": "Chevrolet"
+      },
+      {
+        "text": "Santa Fe",
+        "aliases": [],
+        "points": 1,
+        "note": "Hyundai"
+      },
+      {
+        "text": "Tucson",
+        "aliases": [],
+        "points": 1,
+        "note": "Hyundai"
+      },
+      {
+        "text": "Tacoma",
+        "aliases": [],
+        "points": 1,
+        "note": "Toyota"
+      },
+      {
+        "text": "Colorado",
+        "aliases": [],
+        "points": 1,
+        "note": "Chevrolet"
+      },
+      {
+        "text": "Dakota",
+        "aliases": [],
+        "points": 1,
+        "note": "Dodge"
+      },
+      {
+        "text": "Yukon",
+        "aliases": [],
+        "points": 3,
+        "note": "GMC"
+      },
+      {
+        "text": "Telluride",
+        "aliases": [],
+        "points": 3,
+        "note": "Kia; Colorado ski town"
+      },
+      {
+        "text": "Durango",
+        "aliases": [],
+        "points": 3,
+        "note": "Dodge; Colorado and Mexico"
+      },
+      {
+        "text": "Kona",
+        "aliases": [],
+        "points": 3,
+        "note": "Hyundai; Hawaii"
+      },
+      {
+        "text": "Santa Cruz",
+        "aliases": [],
+        "points": 3,
+        "note": "Hyundai"
+      },
+      {
+        "text": "Aspen",
+        "aliases": [],
+        "points": 3,
+        "note": "Chrysler"
+      },
+      {
+        "text": "Cayenne",
+        "aliases": [],
+        "points": 3,
+        "note": "Porsche; capital of French Guiana"
+      },
+      {
+        "text": "Murano",
+        "aliases": [],
+        "points": 3,
+        "note": "Nissan; Venice's glass island"
+      },
+      {
+        "text": "Taos",
+        "aliases": [],
+        "points": 3,
+        "note": "Volkswagen"
+      },
+      {
+        "text": "Sonoma",
+        "aliases": [],
+        "points": 3,
+        "note": "GMC",
+        "extra": true
+      },
+      {
+        "text": "Baja",
+        "aliases": [],
+        "points": 3,
+        "note": "Subaru",
+        "extra": true
+      },
+      {
+        "text": "Rainier",
+        "aliases": [],
+        "points": 3,
+        "note": "Buick",
+        "extra": true
+      },
+      {
+        "text": "Everest",
+        "aliases": [],
+        "points": 3,
+        "note": "Ford",
+        "extra": true
+      },
+      {
+        "text": "Palisade",
+        "aliases": [],
+        "points": 3,
+        "note": "Hyundai; town in Colorado",
+        "extra": true
+      },
+      {
+        "text": "Atlas",
+        "aliases": [],
+        "points": 3,
+        "note": "Volkswagen; mountains in North Africa",
+        "extra": true
+      },
+      {
+        "text": "Sequoia",
+        "aliases": [],
+        "points": 3,
+        "note": "Toyota; national park",
+        "extra": true
+      },
+      {
+        "text": "Silverado",
+        "aliases": [],
+        "points": 3,
+        "note": "Chevrolet; community in California",
+        "extra": true
+      },
+      {
+        "text": "Rodeo",
+        "aliases": [],
+        "points": 3,
+        "note": "Isuzu; town in California",
+        "extra": true
+      }
+    ],
+    "leftOut": "Sorento (the town is spelled Sorrento), Malibu and Sedona (a car and a minivan), Denali (a trim level), Tundra"
+  },
+  {
+    "id": "president-name",
+    "categoryA": "A US president's last name",
+    "categoryB": "A first name",
+    "difficulty": "easy",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Jackson",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Taylor",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Madison",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Carter",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Tyler",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Grant",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Lincoln",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Kennedy",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Reagan",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Harrison",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Pierce",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Wilson",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Monroe",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Truman",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Arthur",
+        "aliases": [],
+        "points": 3,
+        "note": "Chester A. Arthur"
+      },
+      {
+        "text": "Jefferson",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cleveland",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Clinton",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Hayes",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Nixon",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Ford",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Washington",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Garfield",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Harding",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "McKinley",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Roosevelt",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Bush, Polk, Trump, Obama, Biden (not used as first names)"
+  },
+  {
+    "id": "nato-name",
+    "categoryA": "A NATO alphabet word (Alfa, Bravo...)",
+    "categoryB": "A first name",
+    "difficulty": "medium",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Charlie",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Juliett",
+        "aliases": [
+          "juliet"
+        ],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Mike",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Romeo",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Oscar",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Victor",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Sierra",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "India",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Delta",
+        "aliases": [],
+        "points": 3,
+        "note": "Delta Burke"
+      },
+      {
+        "text": "Echo",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Quebec",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Lima",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Papa, Bravo, Golf, Tango"
+  },
+  {
+    "id": "calendar-name",
+    "categoryA": "A day, month, season or time of day",
+    "categoryB": "A first name",
+    "difficulty": "easy",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "April",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "May",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "June",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Summer",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Autumn",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "August",
+        "aliases": [],
+        "points": 3,
+        "note": "Playwright August Wilson"
+      },
+      {
+        "text": "Dawn",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Eve",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Wednesday",
+        "aliases": [],
+        "points": 3,
+        "note": "Wednesday Addams"
+      },
+      {
+        "text": "January",
+        "aliases": [],
+        "points": 3,
+        "note": "January Jones"
+      },
+      {
+        "text": "Winter",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Tuesday",
+        "aliases": [],
+        "points": 3,
+        "note": "Tuesday Weld"
+      },
+      {
+        "text": "Friday",
+        "aliases": [],
+        "points": 3,
+        "note": "Robinson Crusoe",
+        "extra": true
+      },
+      {
+        "text": "Spring",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Sunday",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Easter",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Noel",
+        "aliases": [],
+        "points": 3,
+        "note": "Another word for Christmas",
+        "extra": true
+      },
+      {
+        "text": "Holiday",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Julie, Augustus, Avril (not the same word)"
+  },
+  {
+    "id": "team-nature",
+    "categoryA": "A pro sports team in the US or Canada",
+    "categoryB": "A force or thing in nature (not alive)",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Heat",
+        "aliases": [],
+        "points": 1,
+        "note": "Miami"
+      },
+      {
+        "text": "Thunder",
+        "aliases": [],
+        "points": 1,
+        "note": "Oklahoma City"
+      },
+      {
+        "text": "Lightning",
+        "aliases": [],
+        "points": 1,
+        "note": "Tampa Bay"
+      },
+      {
+        "text": "Suns",
+        "aliases": [
+          "sun"
+        ],
+        "points": 1,
+        "note": "Phoenix, and the Connecticut Sun"
+      },
+      {
+        "text": "Hurricanes",
+        "aliases": [],
+        "points": 1,
+        "note": "Carolina"
+      },
+      {
+        "text": "Avalanche",
+        "aliases": [],
+        "points": 1,
+        "note": "Colorado"
+      },
+      {
+        "text": "Rockies",
+        "aliases": [],
+        "points": 3,
+        "note": "Colorado"
+      },
+      {
+        "text": "Stars",
+        "aliases": [],
+        "points": 3,
+        "note": "Dallas"
+      },
+      {
+        "text": "Storm",
+        "aliases": [],
+        "points": 3,
+        "note": "Seattle"
+      },
+      {
+        "text": "Earthquakes",
+        "aliases": [],
+        "points": 3,
+        "note": "San Jose"
+      },
+      {
+        "text": "Fire",
+        "aliases": [],
+        "points": 3,
+        "note": "Chicago"
+      },
+      {
+        "text": "Galaxy",
+        "aliases": [],
+        "points": 3,
+        "note": "Los Angeles"
+      },
+      {
+        "text": "Rapids",
+        "aliases": [],
+        "points": 3,
+        "note": "Colorado"
+      },
+      {
+        "text": "Sky",
+        "aliases": [],
+        "points": 3,
+        "note": "Chicago"
+      },
+      {
+        "text": "Nuggets",
+        "aliases": [],
+        "points": 3,
+        "note": "Denver; gold nuggets"
+      },
+      {
+        "text": "Flames",
+        "aliases": [],
+        "points": 3,
+        "note": "Calgary",
+        "extra": true
+      },
+      {
+        "text": "Rays",
+        "aliases": [],
+        "points": 3,
+        "note": "Tampa Bay; rays of sunlight",
+        "extra": true
+      },
+      {
+        "text": "Frost",
+        "aliases": [],
+        "points": 3,
+        "note": "Minnesota",
+        "extra": true
+      },
+      {
+        "text": "Torrent",
+        "aliases": [],
+        "points": 3,
+        "note": "Seattle",
+        "extra": true
+      }
+    ],
+    "leftOut": "Maple Leafs (alive), Cyclones and Crimson Tide (college), Comets (no longer play)"
+  },
+  {
+    "id": "team-bird",
+    "categoryA": "A bird",
+    "categoryB": "An NFL, NBA, MLB or NHL team",
+    "difficulty": "easy",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Eagles",
+        "aliases": [],
+        "points": 1,
+        "note": "Philadelphia"
+      },
+      {
+        "text": "Falcons",
+        "aliases": [],
+        "points": 1,
+        "note": "Atlanta"
+      },
+      {
+        "text": "Ravens",
+        "aliases": [],
+        "points": 1,
+        "note": "Baltimore"
+      },
+      {
+        "text": "Cardinals",
+        "aliases": [],
+        "points": 1,
+        "note": "Arizona and St. Louis"
+      },
+      {
+        "text": "Seahawks",
+        "aliases": [],
+        "points": 1,
+        "note": "Seattle"
+      },
+      {
+        "text": "Hawks",
+        "aliases": [],
+        "points": 1,
+        "note": "Atlanta"
+      },
+      {
+        "text": "Orioles",
+        "aliases": [],
+        "points": 1,
+        "note": "Baltimore"
+      },
+      {
+        "text": "Blue Jays",
+        "aliases": [],
+        "points": 1,
+        "note": "Toronto"
+      },
+      {
+        "text": "Penguins",
+        "aliases": [],
+        "points": 3,
+        "note": "Pittsburgh"
+      },
+      {
+        "text": "Pelicans",
+        "aliases": [],
+        "points": 3,
+        "note": "New Orleans"
+      },
+      {
+        "text": "Ducks",
+        "aliases": [],
+        "points": 3,
+        "note": "Anaheim"
+      },
+      {
+        "text": "Raptors",
+        "aliases": [],
+        "points": 3,
+        "note": "Toronto; also a word for birds of prey"
+      }
+    ],
+    "leftOut": "Blackhawks (named after a person), Thrashers (no longer play)"
+  },
+  {
+    "id": "vehicle-verb",
+    "categoryA": "Something that carries people or cargo",
+    "categoryB": "Something you can do",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Train",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Ship",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Bike",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Truck",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Bus",
+        "aliases": [],
+        "points": 3,
+        "note": "Bus tables"
+      },
+      {
+        "text": "Coach",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Tank",
+        "aliases": [],
+        "points": 3,
+        "note": "Fail badly"
+      },
+      {
+        "text": "Ferry",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Barge",
+        "aliases": [],
+        "points": 3,
+        "note": "Barge in"
+      },
+      {
+        "text": "Balloon",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Rocket",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Jet",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Tug",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Cart",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Taxi",
+        "aliases": [],
+        "points": 3,
+        "note": "What planes do on the runway"
+      },
+      {
+        "text": "Raft",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Plane",
+        "aliases": [],
+        "points": 3,
+        "note": "Smooth wood",
+        "extra": true
+      },
+      {
+        "text": "Cycle",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Canoe",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Sled",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Ski",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Skate",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Punt",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Boat",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Wheelbarrow",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Car, Van (not verbs); Sail (part of a boat)"
+  },
+  {
+    "id": "bird-name",
+    "categoryA": "A bird",
+    "categoryB": "A first name",
+    "difficulty": "medium",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Robin",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Jay",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Raven",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Wren",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Martin",
+        "aliases": [],
+        "points": 3,
+        "note": "Purple martin"
+      },
+      {
+        "text": "Drake",
+        "aliases": [],
+        "points": 3,
+        "note": "A male duck"
+      },
+      {
+        "text": "Merlin",
+        "aliases": [],
+        "points": 3,
+        "note": "A small falcon"
+      },
+      {
+        "text": "Phoebe",
+        "aliases": [],
+        "points": 3,
+        "note": "A North American flycatcher"
+      },
+      {
+        "text": "Rhea",
+        "aliases": [],
+        "points": 3,
+        "note": "A large flightless bird"
+      },
+      {
+        "text": "Dove",
+        "aliases": [],
+        "points": 3,
+        "note": "Dove Cameron"
+      },
+      {
+        "text": "Teal",
+        "aliases": [],
+        "points": 3,
+        "note": "A small duck"
+      },
+      {
+        "text": "Lark",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Phoenix",
+        "aliases": [],
+        "points": 3,
+        "note": "Mythical",
+        "extra": true
+      },
+      {
+        "text": "Peregrine",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Mavis",
+        "aliases": [],
+        "points": 3,
+        "note": "Old name for the song thrush",
+        "extra": true
+      },
+      {
+        "text": "Linnet",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Starling",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Kestrel",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Crane",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Finch",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Swift (a surname), Birdie (not a kind of bird), Paloma (Spanish)"
+  },
+  {
+    "id": "boardgame-word",
+    "categoryA": "A board or party game",
+    "categoryB": "An everyday word",
+    "difficulty": "easy",
+    "coverage": "open",
+    "answers": [
+      {
+        "text": "Sorry",
+        "aliases": [
+          "sorry!"
+        ],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Risk",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Trouble",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Life",
+        "aliases": [
+          "the game of life",
+          "game of life"
+        ],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Operation",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Clue",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Monopoly",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Battleship",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Twister",
+        "aliases": [],
+        "points": 3,
+        "note": "A tornado"
+      },
+      {
+        "text": "Taboo",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Mastermind",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Boggle",
+        "aliases": [],
+        "points": 3,
+        "note": "Boggle the mind"
+      },
+      {
+        "text": "Scrabble",
+        "aliases": [],
+        "points": 3,
+        "note": "Scrabble around for something"
+      },
+      {
+        "text": "Pandemic",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Perfection",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Go",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Checkers",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Mouse trap",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Password",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Diplomacy",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Aggravation",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Balderdash",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Outburst",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Cranium",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Dominion",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Splendor",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Charades",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Pit",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Wingspan",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Hive",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Yahtzee, Jenga, Catan, Othello (not everyday words)"
+  },
+  {
+    "id": "musical-word",
+    "categoryA": "A Broadway musical",
+    "categoryB": "An everyday word",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Cats",
+        "aliases": [
+          "cat"
+        ],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Hair",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Grease",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Rent",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Wicked",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Hairspray",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Waitress",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Carousel",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Company",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Cabaret",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Chess",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Once",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Six",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Nine",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Fame",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Assassins",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Follies",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Parade",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Big",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Passion",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Ragtime",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Contact",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Shucked",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Gypsy",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Titanic",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Annie, Evita, Hamilton (names); School of Rock (a phrase)"
+  },
+  {
+    "id": "soap-word",
+    "categoryA": "A soap, detergent or cleaning brand",
+    "categoryB": "An everyday word",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Tide",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Dawn",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Dove",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Gain",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Joy",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Cheer",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "All",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Era",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Dial",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Shout",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Pledge",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Bounce",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Cascade",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Comet",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Ivory",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Snuggle",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Zest",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Coast",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Finish",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Bold",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Surf",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Method",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Caress",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Arm & Hammer",
+        "aliases": [
+          "arm and hammer"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Mr. Clean, Clorox, Lysol, Ajax (not everyday words)"
+  },
+  {
+    "id": "furniture-other",
+    "categoryA": "A piece of furniture",
+    "categoryB": "Something else entirely",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Table",
+        "aliases": [],
+        "points": 1,
+        "note": "A chart of numbers"
+      },
+      {
+        "text": "Chest",
+        "aliases": [],
+        "points": 1,
+        "note": "Part of the body"
+      },
+      {
+        "text": "Cabinet",
+        "aliases": [],
+        "points": 1,
+        "note": "The president's advisers"
+      },
+      {
+        "text": "Bench",
+        "aliases": [],
+        "points": 1,
+        "note": "Where judges and substitutes sit"
+      },
+      {
+        "text": "Bed",
+        "aliases": [],
+        "points": 1,
+        "note": "River bed or flower bed"
+      },
+      {
+        "text": "Vanity",
+        "aliases": [],
+        "points": 3,
+        "note": "Being vain"
+      },
+      {
+        "text": "Secretary",
+        "aliases": [],
+        "points": 3,
+        "note": "An office worker; also a writing desk"
+      },
+      {
+        "text": "Ottoman",
+        "aliases": [],
+        "points": 3,
+        "note": "The empire"
+      },
+      {
+        "text": "Stool",
+        "aliases": [],
+        "points": 3,
+        "note": "What a doctor asks for a sample of"
+      },
+      {
+        "text": "Island",
+        "aliases": [],
+        "points": 3,
+        "note": "Kitchen island"
+      },
+      {
+        "text": "Buffet",
+        "aliases": [],
+        "points": 3,
+        "note": "All you can eat"
+      },
+      {
+        "text": "Rocker",
+        "aliases": [],
+        "points": 3,
+        "note": "A musician"
+      },
+      {
+        "text": "Console",
+        "aliases": [],
+        "points": 3,
+        "note": "Comfort someone; a game machine"
+      },
+      {
+        "text": "Bureau",
+        "aliases": [],
+        "points": 3,
+        "note": "As in the FBI"
+      },
+      {
+        "text": "Hutch",
+        "aliases": [],
+        "points": 3,
+        "note": "A rabbit's home"
+      },
+      {
+        "text": "Couch",
+        "aliases": [],
+        "points": 3,
+        "note": "Couch it in polite terms",
+        "extra": true
+      },
+      {
+        "text": "Dresser",
+        "aliases": [],
+        "points": 3,
+        "note": "A sharp dresser",
+        "extra": true
+      },
+      {
+        "text": "Chair",
+        "aliases": [],
+        "points": 3,
+        "note": "Head of a committee",
+        "extra": true
+      },
+      {
+        "text": "Shelf",
+        "aliases": [],
+        "points": 3,
+        "note": "Continental shelf",
+        "extra": true
+      },
+      {
+        "text": "Bar",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Crib",
+        "aliases": [],
+        "points": 3,
+        "note": "Cheat sheet",
+        "extra": true
+      },
+      {
+        "text": "Counter",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Throne",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Lounge",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Swing",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Davenport",
+        "aliases": [],
+        "points": 3,
+        "note": "City in Iowa",
+        "extra": true
+      }
+    ],
+    "leftOut": "Sofa, Futon, Armoire (no other meaning)"
+  },
+  {
+    "id": "shoe-other",
+    "categoryA": "A kind of shoe",
+    "categoryB": "Something else entirely",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Boot",
+        "aliases": [],
+        "points": 1,
+        "note": "A car boot, or starting a computer"
+      },
+      {
+        "text": "Pump",
+        "aliases": [
+          "pumps"
+        ],
+        "points": 1,
+        "note": "Moves water or gas"
+      },
+      {
+        "text": "Loafer",
+        "aliases": [
+          "loafers"
+        ],
+        "points": 1,
+        "note": "A lazy person"
+      },
+      {
+        "text": "Slide",
+        "aliases": [
+          "slides"
+        ],
+        "points": 1,
+        "note": "At the playground"
+      },
+      {
+        "text": "Platform",
+        "aliases": [
+          "platforms"
+        ],
+        "points": 1,
+        "note": "Train station"
+      },
+      {
+        "text": "Trainer",
+        "aliases": [
+          "trainers"
+        ],
+        "points": 1,
+        "note": "At the gym"
+      },
+      {
+        "text": "Clog",
+        "aliases": [
+          "clogs"
+        ],
+        "points": 3,
+        "note": "Blocks a drain"
+      },
+      {
+        "text": "Mule",
+        "aliases": [
+          "mules"
+        ],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Wedge",
+        "aliases": [
+          "wedges"
+        ],
+        "points": 3,
+        "note": "A golf club"
+      },
+      {
+        "text": "Flat",
+        "aliases": [
+          "flats"
+        ],
+        "points": 3,
+        "note": "A British apartment; a flat tire"
+      },
+      {
+        "text": "Heel",
+        "aliases": [
+          "heels"
+        ],
+        "points": 3,
+        "note": "End of a loaf; wrestling villain"
+      },
+      {
+        "text": "Flip-flop",
+        "aliases": [
+          "flip-flops"
+        ],
+        "points": 3,
+        "note": "Change your position"
+      },
+      {
+        "text": "Moccasin",
+        "aliases": [
+          "moccasins"
+        ],
+        "points": 3,
+        "note": "A snake"
+      },
+      {
+        "text": "Oxford",
+        "aliases": [
+          "oxfords"
+        ],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Brogue",
+        "aliases": [
+          "brogues"
+        ],
+        "points": 3,
+        "note": "An Irish accent"
+      },
+      {
+        "text": "Runner",
+        "aliases": [
+          "runners"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Sneaker",
+        "aliases": [
+          "sneakers"
+        ],
+        "points": 3,
+        "note": "Someone who sneaks",
+        "extra": true
+      },
+      {
+        "text": "Cleat",
+        "aliases": [
+          "cleats"
+        ],
+        "points": 3,
+        "note": "Ties a boat's rope",
+        "extra": true
+      },
+      {
+        "text": "Derby",
+        "aliases": [
+          "derbies"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Wellington",
+        "aliases": [
+          "wellingtons"
+        ],
+        "points": 3,
+        "note": "Capital of New Zealand",
+        "extra": true
+      },
+      {
+        "text": "Croc",
+        "aliases": [
+          "crocs"
+        ],
+        "points": 3,
+        "note": "Crocodile",
+        "extra": true
+      },
+      {
+        "text": "Mary Jane",
+        "aliases": [
+          "mary janes"
+        ],
+        "points": 3,
+        "note": "Slang for marijuana",
+        "extra": true
+      },
+      {
+        "text": "Spike",
+        "aliases": [
+          "spikes"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Skate",
+        "aliases": [
+          "skates"
+        ],
+        "points": 3,
+        "note": "A fish",
+        "extra": true
+      },
+      {
+        "text": "Monk",
+        "aliases": [
+          "monks"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Chelsea",
+        "aliases": [
+          "chelsea boots"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Sandal, Slipper, Stiletto (borderline: also a knife)"
+  },
+  {
+    "id": "cocktail-other",
+    "categoryA": "A cocktail",
+    "categoryB": "Something else entirely",
+    "difficulty": "medium",
+    "coverage": "open",
+    "answers": [
+      {
+        "text": "Screwdriver",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Manhattan",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Cosmopolitan",
+        "aliases": [
+          "cosmo"
+        ],
+        "points": 1,
+        "note": "The magazine"
+      },
+      {
+        "text": "Hurricane",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Zombie",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "White Russian",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Bloody Mary",
+        "aliases": [],
+        "points": 1,
+        "note": "Queen Mary I"
+      },
+      {
+        "text": "Old Fashioned",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Sidecar",
+        "aliases": [],
+        "points": 3,
+        "note": "On a motorcycle"
+      },
+      {
+        "text": "Grasshopper",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Mudslide",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Mimosa",
+        "aliases": [],
+        "points": 3,
+        "note": "A tree with pink puffy flowers"
+      },
+      {
+        "text": "Painkiller",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Kamikaze",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Gimlet",
+        "aliases": [],
+        "points": 3,
+        "note": "A tool for boring holes"
+      },
+      {
+        "text": "Stinger",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Greyhound",
+        "aliases": [],
+        "points": 3,
+        "note": "A dog and a bus",
+        "extra": true
+      },
+      {
+        "text": "Rusty Nail",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Black Russian",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Punch",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Salty Dog",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Godfather",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Aviation",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Paloma",
+        "aliases": [],
+        "points": 3,
+        "note": "Spanish for dove",
+        "extra": true
+      },
+      {
+        "text": "Sea Breeze",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Margarita",
+        "aliases": [],
+        "points": 3,
+        "note": "A woman's name",
+        "extra": true
+      },
+      {
+        "text": "Bellini",
+        "aliases": [],
+        "points": 3,
+        "note": "An opera composer",
+        "extra": true
+      },
+      {
+        "text": "Mule",
+        "aliases": [
+          "moscow mule"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Lemon Drop",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Last Word",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Bee's Knees",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Martini, Mojito, Negroni, Daiquiri"
+  },
+  {
+    "id": "president-word",
+    "categoryA": "A US president's last name",
+    "categoryB": "An everyday word",
+    "difficulty": "medium",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Bush",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Grant",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Trump",
+        "aliases": [],
+        "points": 1,
+        "note": "Trump card"
+      },
+      {
+        "text": "Ford",
+        "aliases": [],
+        "points": 1,
+        "note": "Cross a river"
+      },
+      {
+        "text": "Pierce",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Hoover",
+        "aliases": [],
+        "points": 3,
+        "note": "British for vacuum"
+      },
+      {
+        "text": "Carter",
+        "aliases": [],
+        "points": 3,
+        "note": "Someone who moves goods by cart"
+      }
+    ],
+    "leftOut": "Polk, Tyler, Hayes, Wilson (only sound like words); Lincoln, Cleveland (names of places, not words)"
+  },
+  {
+    "id": "country-word",
+    "categoryA": "A country",
+    "categoryB": "An everyday word in lowercase",
+    "difficulty": "hard",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Turkey",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "China",
+        "aliases": [],
+        "points": 1,
+        "note": "Fine plates"
+      },
+      {
+        "text": "Chad",
+        "aliases": [],
+        "points": 3,
+        "note": "The paper scraps in the 2000 Florida recount"
+      },
+      {
+        "text": "Japan",
+        "aliases": [],
+        "points": 3,
+        "note": "A glossy black lacquer"
+      },
+      {
+        "text": "Guinea",
+        "aliases": [],
+        "points": 3,
+        "note": "An old British coin"
+      },
+      {
+        "text": "Panama",
+        "aliases": [],
+        "points": 3,
+        "note": "The hat"
+      },
+      {
+        "text": "Brazil",
+        "aliases": [],
+        "points": 3,
+        "note": "Brazil nut, or a red dye wood"
+      }
+    ],
+    "leftOut": "Chile, Greece, Hungary, Wales (only sound like words); Jersey (not a country); Niger (never use)"
+  },
+  {
+    "id": "carpart-other",
+    "categoryA": "A part of a car",
+    "categoryB": "Something else entirely",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Trunk",
+        "aliases": [],
+        "points": 1,
+        "note": "Elephant or tree"
+      },
+      {
+        "text": "Hood",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Horn",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Clutch",
+        "aliases": [],
+        "points": 1,
+        "note": "A small purse"
+      },
+      {
+        "text": "Spoiler",
+        "aliases": [],
+        "points": 1,
+        "note": "Ruins the ending"
+      },
+      {
+        "text": "Tank",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Battery",
+        "aliases": [],
+        "points": 3,
+        "note": "Assault and battery"
+      },
+      {
+        "text": "Muffler",
+        "aliases": [],
+        "points": 3,
+        "note": "A scarf"
+      },
+      {
+        "text": "Fender",
+        "aliases": [],
+        "points": 3,
+        "note": "The guitar"
+      },
+      {
+        "text": "Shock",
+        "aliases": [
+          "shocks"
+        ],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Choke",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Plug",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Exhaust",
+        "aliases": [],
+        "points": 3,
+        "note": "Tire out"
+      },
+      {
+        "text": "Transmission",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Boot",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Bonnet",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Wing",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Belt",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Jack",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Bumper",
+        "aliases": [],
+        "points": 3,
+        "note": "A bumper crop",
+        "extra": true
+      },
+      {
+        "text": "Dash",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Key",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Mirror",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Seat",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Wheel",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Fan",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Window",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Tire",
+        "aliases": [],
+        "points": 3,
+        "note": "Get tired",
+        "extra": true
+      },
+      {
+        "text": "Pedal",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Mount",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Light",
+        "aliases": [
+          "lights"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Gear",
+        "aliases": [
+          "gears"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Radiator (borderline: also heats a room), Brake (the word is break)"
+  },
+  {
+    "id": "bakery-other",
+    "categoryA": "Something from a bakery",
+    "categoryB": "Something else entirely",
+    "difficulty": "medium",
+    "coverage": "leaky",
+    "answers": [
+      {
+        "text": "Roll",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Bun",
+        "aliases": [],
+        "points": 1,
+        "note": "A hairstyle"
+      },
+      {
+        "text": "Toast",
+        "aliases": [],
+        "points": 1,
+        "note": "Raise a glass"
+      },
+      {
+        "text": "Cookie",
+        "aliases": [],
+        "points": 1,
+        "note": "Website tracking"
+      },
+      {
+        "text": "Danish",
+        "aliases": [],
+        "points": 1,
+        "note": "From Denmark"
+      },
+      {
+        "text": "Cake",
+        "aliases": [],
+        "points": 1,
+        "note": "The band; \"a piece of cake\""
+      },
+      {
+        "text": "Turnover",
+        "aliases": [],
+        "points": 3,
+        "note": "Losing the ball; staff leaving"
+      },
+      {
+        "text": "Tart",
+        "aliases": [],
+        "points": 3,
+        "note": "Sour"
+      },
+      {
+        "text": "Loaf",
+        "aliases": [],
+        "points": 3,
+        "note": "Laze around"
+      },
+      {
+        "text": "Bear claw",
+        "aliases": [],
+        "points": 3,
+        "note": "An actual bear's claw"
+      },
+      {
+        "text": "Napoleon",
+        "aliases": [],
+        "points": 3,
+        "note": "The emperor"
+      },
+      {
+        "text": "Bagel",
+        "aliases": [],
+        "points": 3,
+        "note": "A 6-0 set in tennis"
+      },
+      {
+        "text": "Baguette",
+        "aliases": [],
+        "points": 3,
+        "note": "A gem cut; a Fendi handbag"
+      },
+      {
+        "text": "Sponge",
+        "aliases": [],
+        "points": 3,
+        "note": "Sponge cake"
+      },
+      {
+        "text": "Twist",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Elephant ear",
+        "aliases": [],
+        "points": 3,
+        "note": "A plant",
+        "extra": true
+      },
+      {
+        "text": "Pie",
+        "aliases": [],
+        "points": 3,
+        "note": "Pie chart",
+        "extra": true
+      },
+      {
+        "text": "Wrap",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Rye",
+        "aliases": [],
+        "points": 3,
+        "note": "Whiskey",
+        "extra": true
+      },
+      {
+        "text": "Pretzel",
+        "aliases": [],
+        "points": 3,
+        "note": "A yoga-like tangle",
+        "extra": true
+      },
+      {
+        "text": "Cracker",
+        "aliases": [],
+        "points": 3,
+        "note": "A Christmas cracker",
+        "extra": true
+      },
+      {
+        "text": "Ladyfinger",
+        "aliases": [],
+        "points": 3,
+        "note": "Okra",
+        "extra": true
+      },
+      {
+        "text": "Muffin",
+        "aliases": [],
+        "points": 3,
+        "note": "A pet name",
+        "extra": true
+      },
+      {
+        "text": "Biscuit",
+        "aliases": [],
+        "points": 3,
+        "note": "Unglazed pottery; slang for a hockey puck",
+        "extra": true
+      },
+      {
+        "text": "Brownie",
+        "aliases": [],
+        "points": 3,
+        "note": "A junior Girl Scout",
+        "extra": true
+      }
+    ],
+    "leftOut": "Croissant (French for crescent), Donut, Scone"
+  },
+  {
+    "id": "hairstyle-other",
+    "categoryA": "A hairstyle",
+    "categoryB": "Something else entirely",
+    "difficulty": "easy",
+    "coverage": "closed",
+    "answers": [
+      {
+        "text": "Bun",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Bob",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Beehive",
+        "aliases": [],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Bangs",
+        "aliases": [],
+        "points": 1,
+        "note": "Loud noises"
+      },
+      {
+        "text": "Pixie",
+        "aliases": [
+          "pixie cut"
+        ],
+        "points": 1,
+        "note": ""
+      },
+      {
+        "text": "Mohawk",
+        "aliases": [],
+        "points": 1,
+        "note": "A Native American nation"
+      },
+      {
+        "text": "Mullet",
+        "aliases": [],
+        "points": 3,
+        "note": "A fish"
+      },
+      {
+        "text": "Shag",
+        "aliases": [],
+        "points": 3,
+        "note": "A carpet"
+      },
+      {
+        "text": "Fade",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Cornrows",
+        "aliases": [
+          "corn rows"
+        ],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Crop",
+        "aliases": [],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Wave",
+        "aliases": [
+          "waves"
+        ],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Pigtails",
+        "aliases": [
+          "pigtail"
+        ],
+        "points": 3,
+        "note": ""
+      },
+      {
+        "text": "Highlights",
+        "aliases": [],
+        "points": 3,
+        "note": "The best bits of a game"
+      },
+      {
+        "text": "Part",
+        "aliases": [],
+        "points": 3,
+        "note": "A role in a play"
+      },
+      {
+        "text": "Fringe",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Flattop",
+        "aliases": [
+          "flat top"
+        ],
+        "points": 3,
+        "note": "A diner griddle",
+        "extra": true
+      },
+      {
+        "text": "Layers",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Curls",
+        "aliases": [
+          "curl"
+        ],
+        "points": 3,
+        "note": "A biceps exercise",
+        "extra": true
+      },
+      {
+        "text": "Ponytail",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Rat tail",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Fishtail",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Locks",
+        "aliases": [
+          "locs"
+        ],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Queue",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      },
+      {
+        "text": "Spikes",
+        "aliases": [],
+        "points": 3,
+        "note": "",
+        "extra": true
+      }
+    ],
+    "leftOut": "Afro, Perm, Braid, Crew cut"
+  }
+]
