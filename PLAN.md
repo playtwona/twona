@@ -78,3 +78,33 @@ Creating a GitHub repo, deploying, buying a domain or adding any paid service.
 
 ## Later, only if people come back daily (do not build now)
 An ad on the results page, a paid archive and unlimited mode, themed packs, and player statistics such as "only 4% got this".
+
+## Hosting and security (added at the user's request, 2026-12-25)
+Research and recommendations only. Nothing here gets built, signed up for or deployed without the user's OK. Prices were read from web search on 2026-12-25; recheck before committing.
+
+### Prototype: a static site with no accounts
+- Recommended host: Cloudflare (Pages, or Workers static assets). Static requests are free and unlimited on the free plan, and server code can be added later on the same platform (100,000 requests a day free, then a $5/month plan).
+- Avoid Vercel's free plan if this might make money: it is limited to non-commercial personal use.
+- With no server, database or logins, there is very little to attack. What remains is someone taking over the hosting, domain or GitHub account, or a bad npm package.
+- Do from the first deploy: two-factor sign-in on GitHub, the host and the domain registrar; domain lock; HTTPS only; a strict Content-Security-Policy and the usual security headers; few dependencies, a committed lockfile and automated dependency alerts; no secrets in the repo or in front-end code.
+- Never render player-typed text as HTML.
+
+### If it goes ad-supported
+Ads run other companies' scripts on our page. That weakens the Content-Security-Policy and brings cookie-consent duties. Keep ads on the results page only, and never on a page that handles sign-in or payment.
+
+### If it goes paid
+This turns a static site into a real service, so treat it as its own project phase.
+
+1. **Do not store passwords.** Use a hosted sign-in service with email links, Google/Apple sign-in or passkeys. Supabase Auth and Clerk are both reported to have free tiers around 50,000 monthly users.
+2. **Never touch card numbers.** Send players to a payment page hosted by the provider (a redirect, not a form embedded in ours). This keeps us in the lightest card-security category.
+3. **Prefer a "merchant of record"** such as Paddle, Lemon Squeezy or Stripe Managed Payments. They are the legal seller and handle sales tax and VAT. Reported cost is about 5% + $0.50 per sale. On a $3 purchase that is about 22%, so favour a yearly price or a larger one-time unlock over a small monthly one.
+4. **The server decides who has paid.** Grant access only from the provider's signed webhook, verify the signature, and handle repeats, refunds and cancellations. Never trust a "paid" flag in the browser.
+5. **Move answers off the page for paid content.** Send only the prompt, check guesses on the server, and return missed answers after the prompt ends. The timer must also be enforced there. The free daily can stay static.
+6. **Lock down data.** Store only a user id, email, purchase status and scores. Per-user access rules on every table, tested by trying to read another user's data. Rate limits on sign-in and guess checking. Keys in the host's secret store, separate for test and live.
+7. **Be ready for problems.** Backups, error alerts, spending caps, a privacy policy, account deletion, and a security review before launch.
+
+### What this changes now
+Almost nothing, which is the point. Keep the game logic free of React and browser calls (already in the plan) so the same matching code can run on a server later. Keep loading prompts behind one small module, so its source can change from a bundled file to an API.
+
+### Decide later
+Ads or paid; one-time unlock or subscription; whether streaks should sync between devices (that alone would require accounts).
