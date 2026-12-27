@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties, type FormEvent, type ReactNode } from 'react'
 import { MAX_GUESS_LENGTH, PROMPT_SECONDS } from '../game/config'
-import type { GuessResult } from '../game/matching'
+import { wasRespelled, type GuessResult } from '../game/matching'
 import { msLeft, type Run } from '../game/run'
 import { bestCatch, zoneOf } from '../game/scoring'
 import type { Prompt } from '../game/types'
@@ -33,7 +33,7 @@ const TICKS = Array.from({ length: PROMPT_SECONDS }, (_, i) => i)
 export function Play({ prompt, run, score, left, onGuess, onFinish }: Props) {
   const input = useRef<HTMLInputElement>(null)
   const list = useRef<HTMLUListElement>(null)
-  const [last, setLast] = useState<{ id: number; text: string; kind: string } | null>(null)
+  const [last, setLast] = useState<{ id: number; text: string; kind: string; typed?: string } | null>(null)
   const ms = msLeft(run, useNow(100))
   const seconds = Math.ceil(ms / 1000)
   const found = run.found[run.index]!
@@ -71,6 +71,7 @@ export function Play({ prompt, run, score, left, onGuess, onFinish }: Props) {
       id: (last?.id ?? 0) + 1,
       text: result.kind === 'miss' ? shorten(text) : result.answer.text,
       kind: result.kind,
+      typed: result.kind === 'hit' && wasRespelled(result.answer, text) ? shorten(text) : undefined,
     })
   }
 
@@ -127,6 +128,11 @@ export function Play({ prompt, run, score, left, onGuess, onFinish }: Props) {
               {last?.kind === 'miss' && (
                 <span key={last.id} className="rejected" data-word={last.text}>
                   {last.text}
+                </span>
+              )}
+              {last?.typed && (
+                <span key={last.id} className="fades">
+                  “{last.typed}” is {last.text}
                 </span>
               )}
               {last?.kind === 'repeat' && (

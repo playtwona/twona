@@ -1,7 +1,7 @@
 import { expect, it } from 'vitest'
-import { LAST_WORD_GRACE_MS, NOT_TYPOS } from '../src/game/config'
+import { LAST_WORD_GRACE_MS } from '../src/game/config'
 import { allPrompts, getPrompt } from '../src/game/content'
-import { checkGuess, normalize, pluralForms } from '../src/game/matching'
+import { checkGuess, NOT_TYPOS, normalize, pluralForms } from '../src/game/matching'
 import { finishPrompt, msLeft, newRun, startPrompt, tick } from '../src/game/run'
 import { emptySave, isAhead } from '../src/game/storage'
 

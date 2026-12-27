@@ -48,6 +48,7 @@ The end-to-end tests drive the installed Microsoft Edge. Use `BROWSER_CHANNEL=ch
 ## Where things are
 - `content/prompts.json`: the prompts and answers
 - `content/schedule.json`: which prompts make up each day, and the practice set
+- `content/real-words.json`: words that must never be read as a misspelling, because they mean something else. Add one here if it wrongly counts as an answer.
 - `src/game/`: the rules, with no React or browser code. Tunable numbers are in `config.ts`.
 - `worker/`: the score server
 - `src/ui/`: the screens. `inks.ts` holds the pairs of colours. The colour where two waters meet is always the two multiplied, and a test checks that text stays readable on all of them.

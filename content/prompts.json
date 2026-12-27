@@ -116,7 +116,10 @@
       },
       {
         "text": "Azalea",
-        "aliases": [],
+        "aliases": [
+          "azaelia",
+          "azaylia"
+        ],
         "depth": 5,
         "note": ""
       },
@@ -456,7 +459,10 @@
       },
       {
         "text": "Odyssey",
-        "aliases": [],
+        "aliases": [
+          "odessy",
+          "odessey"
+        ],
         "depth": 4,
         "note": "Homer's epic; Honda minivan"
       },
@@ -568,13 +574,17 @@
       },
       {
         "text": "Cheyenne",
-        "aliases": [],
+        "aliases": [
+          "shyenne"
+        ],
         "depth": 3,
         "note": "Wyoming"
       },
       {
         "text": "Raleigh",
-        "aliases": [],
+        "aliases": [
+          "rawley"
+        ],
         "depth": 3,
         "note": "North Carolina"
       },
@@ -974,7 +984,11 @@
       },
       {
         "text": "Fuchsia",
-        "aliases": [],
+        "aliases": [
+          "fusha",
+          "fushia",
+          "fuschia"
+        ],
         "depth": 3,
         "note": ""
       },
@@ -1098,7 +1112,10 @@
       },
       {
         "text": "Champagne",
-        "aliases": [],
+        "aliases": [
+          "shampagne",
+          "shampain"
+        ],
         "depth": 2,
         "note": ""
       },
@@ -1116,7 +1133,9 @@
       },
       {
         "text": "Bordeaux",
-        "aliases": [],
+        "aliases": [
+          "bordo"
+        ],
         "depth": 3,
         "note": ""
       },
@@ -1128,13 +1147,19 @@
       },
       {
         "text": "Chartreuse",
-        "aliases": [],
+        "aliases": [
+          "shartreuse",
+          "shartroose"
+        ],
         "depth": 4,
         "note": "Liqueur made by monks; the color is named after it"
       },
       {
         "text": "Cognac",
-        "aliases": [],
+        "aliases": [
+          "conyac",
+          "coniac"
+        ],
         "depth": 3,
         "note": ""
       },
@@ -2368,7 +2393,8 @@
       {
         "text": "Gruyère",
         "aliases": [
-          "gruyere"
+          "gruyere",
+          "gruyear"
         ],
         "depth": 3,
         "note": "Swiss district and town (Gruyères)"
@@ -2381,13 +2407,18 @@
       },
       {
         "text": "Camembert",
-        "aliases": [],
+        "aliases": [
+          "camembear",
+          "camembare"
+        ],
         "depth": 3,
         "note": "Village in France"
       },
       {
         "text": "Roquefort",
-        "aliases": [],
+        "aliases": [
+          "rockfort"
+        ],
         "depth": 3,
         "note": "Village in France"
       },
@@ -2411,7 +2442,10 @@
       },
       {
         "text": "Oaxaca",
-        "aliases": [],
+        "aliases": [
+          "wahaca",
+          "oahaca"
+        ],
         "depth": 3,
         "note": "Mexican state and city"
       },
@@ -2475,7 +2509,10 @@
     "answers": [
       {
         "text": "Champagne",
-        "aliases": [],
+        "aliases": [
+          "shampagne",
+          "shampain"
+        ],
         "depth": 1,
         "note": ""
       },
@@ -2487,7 +2524,9 @@
       },
       {
         "text": "Bordeaux",
-        "aliases": [],
+        "aliases": [
+          "bordo"
+        ],
         "depth": 2,
         "note": ""
       },
@@ -2517,7 +2556,10 @@
       },
       {
         "text": "Cognac",
-        "aliases": [],
+        "aliases": [
+          "conyac",
+          "coniac"
+        ],
         "depth": 3,
         "note": ""
       },
@@ -2547,19 +2589,27 @@
       },
       {
         "text": "Chablis",
-        "aliases": [],
+        "aliases": [
+          "shablis",
+          "shablee"
+        ],
         "depth": 4,
         "note": ""
       },
       {
         "text": "Margarita",
-        "aliases": [],
+        "aliases": [
+          "margherita"
+        ],
         "depth": 4,
         "note": "Island in Venezuela"
       },
       {
         "text": "Daiquiri",
-        "aliases": [],
+        "aliases": [
+          "dackeri",
+          "dakiri"
+        ],
         "depth": 5,
         "note": "Village near Santiago de Cuba"
       },
@@ -2571,7 +2621,10 @@
       },
       {
         "text": "Chianti",
-        "aliases": [],
+        "aliases": [
+          "kianti",
+          "keyanti"
+        ],
         "depth": 4,
         "note": ""
       },
@@ -2583,7 +2636,10 @@
       },
       {
         "text": "Beaujolais",
-        "aliases": [],
+        "aliases": [
+          "bojolais",
+          "bojolay"
+        ],
         "depth": 5,
         "note": ""
       },
@@ -2607,7 +2663,9 @@
       },
       {
         "text": "Curaçao",
-        "aliases": [],
+        "aliases": [
+          "curasow"
+        ],
         "depth": 4,
         "note": ""
       },
@@ -2685,13 +2743,20 @@
       },
       {
         "text": "Chihuahua",
-        "aliases": [],
+        "aliases": [
+          "chiwawa",
+          "chiuaua",
+          "chihuaua"
+        ],
         "depth": 1,
         "note": "Mexican state"
       },
       {
         "text": "Newfoundland",
-        "aliases": [],
+        "aliases": [
+          "newfinland",
+          "newfunland"
+        ],
         "depth": 2,
         "note": ""
       },
@@ -3896,7 +3961,9 @@
       },
       {
         "text": "Tombstone",
-        "aliases": [],
+        "aliases": [
+          "toomstone"
+        ],
         "depth": 3,
         "note": "Town in Arizona"
       },
@@ -3958,7 +4025,9 @@
       },
       {
         "text": "Pompeii",
-        "aliases": [],
+        "aliases": [
+          "pompay"
+        ],
         "depth": 4,
         "note": ""
       },
@@ -4154,7 +4223,9 @@
     "answers": [
       {
         "text": "Tahoe",
-        "aliases": [],
+        "aliases": [
+          "taho"
+        ],
         "depth": 1,
         "note": "Chevrolet"
       },
@@ -4280,7 +4351,9 @@
       },
       {
         "text": "Sequoia",
-        "aliases": [],
+        "aliases": [
+          "secoya"
+        ],
         "depth": 3,
         "note": "Toyota; national park"
       },
@@ -4688,7 +4761,9 @@
       },
       {
         "text": "Lightning",
-        "aliases": [],
+        "aliases": [
+          "litening"
+        ],
         "depth": 2,
         "note": "Tampa Bay"
       },
@@ -5747,7 +5822,9 @@
       },
       {
         "text": "Buffet",
-        "aliases": [],
+        "aliases": [
+          "buffay"
+        ],
         "depth": 3,
         "note": "All you can eat"
       },
@@ -5765,7 +5842,10 @@
       },
       {
         "text": "Bureau",
-        "aliases": [],
+        "aliases": [
+          "burow",
+          "buro"
+        ],
         "depth": 3,
         "note": "As in the FBI"
       },
@@ -6149,7 +6229,9 @@
       },
       {
         "text": "Kamikaze",
-        "aliases": [],
+        "aliases": [
+          "kamakazi"
+        ],
         "depth": 3,
         "note": ""
       },
@@ -6221,7 +6303,9 @@
       },
       {
         "text": "Margarita",
-        "aliases": [],
+        "aliases": [
+          "margherita"
+        ],
         "depth": 4,
         "note": "A woman's name"
       },
