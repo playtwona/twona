@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "twona-scores",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "send_metrics": false,
+  "vars": {
+    // Sites allowed to call this from a browser, separated by spaces.
+    "ALLOWED_ORIGINS": "https://playtwona.github.io https://twona.io http://localhost:5173 http://localhost:4180"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "twona-scores",
+      // Replace with the real id from `wrangler d1 create twona-scores` before the first deploy.
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "worker/migrations"
+    }
+  ],
+  "ratelimits": [
+    { "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 30, "period": 60 } }
+  ]
+}

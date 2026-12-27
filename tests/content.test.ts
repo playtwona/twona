@@ -1,17 +1,14 @@
 import { describe, expect, it } from 'vitest'
-import { POINTS, PROMPTS_PER_DAY } from '../src/game/config'
+import { PROMPTS_PER_DAY, ZONES } from '../src/game/config'
 import { allPrompts, getPrompt, schedule } from '../src/game/content'
 import { answerKeys, checkGuess, pluralForms } from '../src/game/matching'
 import { puzzleFor } from '../src/game/puzzles'
 
 describe.each(allPrompts.map((p) => [p.id, p] as const))('prompt %s', (_id, prompt) => {
-  const main = prompt.answers.filter((a) => !a.extra)
-
-  it('has the right number of answers', () => {
-    expect(main.length).toBeGreaterThanOrEqual(4)
-    expect(main.length).toBeLessThanOrEqual(15)
-    expect(main.filter((a) => a.points === POINTS.obvious).length).toBeGreaterThanOrEqual(2)
-    expect(main.filter((a) => a.points === POINTS.sneaky).length).toBeGreaterThanOrEqual(1)
+  it('has an answer everyone can get, and a Twona to fish for', () => {
+    expect(prompt.answers.length).toBeGreaterThanOrEqual(6)
+    expect(prompt.answers.some((a) => a.depth === 1)).toBe(true)
+    expect(prompt.answers.some((a) => a.depth === ZONES.length)).toBe(true)
   })
 
   it('has complete fields', () => {
@@ -19,7 +16,7 @@ describe.each(allPrompts.map((p) => [p.id, p] as const))('prompt %s', (_id, prom
     expect(['easy', 'medium', 'hard']).toContain(prompt.difficulty)
     expect(['closed', 'leaky', 'open']).toContain(prompt.coverage)
     for (const answer of prompt.answers) {
-      expect(Object.values(POINTS), answer.text).toContain(answer.points)
+      expect([1, 2, 3, 4, 5], answer.text).toContain(answer.depth)
       expect(answerKeys(answer).every(Boolean), answer.text).toBe(true)
       expect(typeof answer.note).toBe('string')
     }

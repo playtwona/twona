@@ -6,7 +6,7 @@ export interface Dispute {
   guess: string
 }
 
-export const DISPUTES_KEY = 'double-duty-disputes'
+export const DISPUTES_KEY = 'twona-disputes'
 type Store = Pick<Storage, 'getItem' | 'setItem'>
 
 export function loadDisputes(store: Store): Dispute[] {

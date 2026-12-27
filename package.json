@@ -1,10 +1,11 @@
 {
-  "name": "double-duty",
+  "name": "twona",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:scores": "wrangler d1 migrations apply twona-scores --local && wrangler dev --port 8791",
     "build": "tsc --noEmit && vite build && node scripts/publish-to-root.mjs",
     "preview": "vite preview",
     "test": "vitest run",
@@ -12,6 +13,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
@@ -19,7 +21,8 @@
     "@vitejs/plugin-react": "^6.4.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
-    "vitest": "^4.1.12"
+    "vitest": "^4.1.12",
+    "wrangler": "^4.177.0"
   },
   "dependencies": {
     "@fontsource-variable/anybody": "^6.0.0",

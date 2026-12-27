@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { getPrompt } from '../src/game/content'
 import { openDaily, runScore, updateDaily } from '../src/game/daily'
 import { endPrompt, guess, msLeft, newRun, nextPrompt, startPrompt, tick, type Run } from '../src/game/run'
-import { listedPoints, missedAnswers, promptScore } from '../src/game/scoring'
+import { bestCatch, missedByZone, promptScore } from '../src/game/scoring'
 import { shareText } from '../src/game/share'
 import { emptySave, load, save, STORAGE_KEY, type SaveData } from '../src/game/storage'
 import { currentStreak, NO_STREAK, recordFinish } from '../src/game/streaks'
@@ -44,15 +44,26 @@ describe('timer', () => {
 })
 
 describe('playing', () => {
-  it('scores hits once and charges nothing for misses', () => {
+  it('scores only the deepest catch and charges nothing for misses', () => {
     let run = playing()
-    const kinds = ['jaguar', 'toaster', 'Jaguar', 'cobra', 'fox'].map((text) => {
+    const kinds = ['fox', 'toaster', 'Fox', 'jaguar'].map((text) => {
       const next = guess(run, cars, text, T0 + 1)
       run = next.run
       return next.result?.kind
     })
-    expect(kinds).toEqual(['hit', 'miss', 'repeat', 'hit', 'hit'])
-    expect(promptScore(cars, run.found[0]!)).toBe(1 + 3 + 3)
+    expect(kinds).toEqual(['hit', 'miss', 'repeat', 'hit'])
+    expect(bestCatch(cars, run.found[0]!)?.text).toBe('Fox')
+    expect(promptScore(cars, run.found[0]!)).toBe(75)
+    expect(promptScore(cars, [])).toBe(0)
+  })
+
+  it('ends the prompt on the last cast', () => {
+    let run = playing()
+    for (const text of ['jaguar', 'fox']) run = guess(run, cars, text, T0 + 1).run
+    expect(run.phase).toBe('playing')
+    run = guess(run, cars, 'panda', T0 + 2).run
+    expect(run).toMatchObject({ phase: 'reveal', deadline: null, found: [['Jaguar', 'Fox', 'Panda'], []] })
+    expect(guess(run, cars, 'cobra', T0 + 3).result).toBeNull()
   })
 
   it('moves through every phase, with "I’m done" ending early', () => {
@@ -65,12 +76,12 @@ describe('playing', () => {
     expect(nextPrompt(run)).toBe(run)
   })
 
-  it('reveals missed answers with obscure extras kept apart', () => {
-    const { main, extras } = missedAnswers(cars, ['Jaguar', 'Fox'])
-    expect(main).toHaveLength(14)
-    expect(main.map((a) => a.text)).not.toContain('Jaguar')
-    expect(extras.every((a) => a.extra)).toBe(true)
-    expect(extras.map((a) => a.text)).not.toContain('Fox')
+  it('reveals what got away, deepest first', () => {
+    const missed = missedByZone(cars, ['Jaguar', 'Mustang', 'Panda'])
+    expect(missed.map(({ zone }) => zone.name)).toEqual(['Twona', 'The deep', 'Open sea', 'Reef'])
+    const texts = missed.flatMap(({ answers }) => answers.map((a) => a.text))
+    expect(texts).toHaveLength(cars.answers.length - 3)
+    expect(texts).not.toContain('Panda')
   })
 })
 
@@ -205,10 +216,8 @@ describe('share text', () => {
   const prompts = run.promptIds.map(getPrompt)
 
   it('shows number, score and one emoji per prompt', () => {
-    const all = cars.answers.filter((a) => !a.extra).map((a) => a.text)
-    const found = [all, ['Bread'], [], [], []]
-    expect(shareText(1, prompts, found)).toBe(`Double Duty #1\nScore: ${listedPoints(cars) + 1}\n🟢🟠⚪⚪⚪`)
-    expect(runScore({ ...run, found })).toBe(listedPoints(cars) + 1)
+    expect(shareText(1, prompts, [['Jaguar', 'Panda'], ['Bread'], [], [], []])).toBe('Twona #1\n110/500\n🐟🦐🥾🥾🥾')
+    expect(runScore({ ...run, found: [['Jaguar', 'Panda'], ['Bread'], [], [], []] })).toBe(110)
   })
 
   it('never contains an answer', () => {

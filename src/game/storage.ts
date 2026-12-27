@@ -3,7 +3,7 @@ import type { Run } from './run'
 import { NO_STREAK, type Streak } from './streaks'
 import type { Day } from './types'
 
-export const STORAGE_KEY = 'double-duty'
+export const STORAGE_KEY = 'twona'
 export const STORAGE_VERSION = 1
 
 export interface SaveData {

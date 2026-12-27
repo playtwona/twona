@@ -1,5 +1,5 @@
 /** One play-through of a list of prompts. Pure: every function returns a new run. */
-import { LAST_WORD_GRACE_MS, MAX_GUESS_LENGTH, MAX_REJECTED, PROMPT_SECONDS } from './config'
+import { CASTS_PER_PROMPT, LAST_WORD_GRACE_MS, MAX_GUESS_LENGTH, MAX_REJECTED, PROMPT_SECONDS } from './config'
 import { checkGuess, normalize, type GuessResult } from './matching'
 import type { Prompt } from './types'
 
@@ -68,7 +68,7 @@ export function nextPrompt(run: Run): Run {
   return { ...run, index: run.index + 1, phase: 'ready' }
 }
 
-/** Judge a guess for the current prompt. A null result means guessing is closed. */
+/** Judge a guess for the current prompt. The last cast ends it. A null result means guessing is closed. */
 export function guess(
   run: Run,
   prompt: Prompt,
@@ -82,7 +82,8 @@ export function guess(
   if (result.kind === 'miss') return { run: reject(current, text), result }
   if (result.kind !== 'hit') return { run: current, result }
   const found = current.found.map((list, i) => (i === current.index ? [...list, result.answer.text] : list))
-  return { run: { ...current, found }, result }
+  const next = { ...current, found }
+  return { run: found[current.index]!.length >= CASTS_PER_PROMPT ? endPrompt(next) : next, result }
 }
 
 function reject(run: Run, text: string): Run {

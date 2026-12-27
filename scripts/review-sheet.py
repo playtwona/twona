@@ -2,21 +2,21 @@
 import json
 from collections import Counter
 
+# Same names and points as ZONES in src/game/config.ts.
+ZONES = [("Shallows", 10), ("Reef", 25), ("Open sea", 50), ("The deep", 75), ("Twona", 100)]
+
 prompts = json.load(open("content/prompts.json", encoding="utf-8"))
 def show(a): return a["text"] + (f" ({a['note']})" if a["note"] else "")
 out = ["# Prompt review sheet", "",
        "Generated from `content/prompts.json` by `scripts/review-sheet.py`. Edit the JSON, not this file.", "",
-       "- **Obvious** scores 1, **Sneaky** scores 3.",
-       "- **Also accepted**: fair but obscure, so it counts for 3 if typed.",
+       "- Each answer is rated by how niche it is: " + ", ".join(f"**{n}** {pts}" for n, pts in ZONES) + ".",
        "- **Left out**: considered and rejected, with the reason.",
        "- **Coverage** is how complete the list can be: *closed* (nearly everything is here), *leaky* (a few fair answers may be missing), *open* (players will find ones we missed).", ""]
 for i, p in enumerate(prompts, 1):
-    main = [a for a in p["answers"] if not a.get("extra")]
     out += [f"## {i}. {p['categoryA']} + {p['categoryB'][0].lower() + p['categoryB'][1:]}",
             f"`{p['id']}` · {p['difficulty']} · coverage: {p['coverage']}", ""]
-    for label, items in (("Obvious", [a for a in main if a["points"] == 1]),
-                         ("Sneaky", [a for a in main if a["points"] == 3]),
-                         ("Also accepted", [a for a in p["answers"] if a.get("extra")])):
+    for depth, (label, _) in enumerate(ZONES, 1):
+        items = [a for a in p["answers"] if a["depth"] == depth]
         if items: out.append(f"- **{label}:** " + "; ".join(map(show, items)))
     if p["leftOut"]: out.append(f"- **Left out:** {p['leftOut']}")
     out.append("")

@@ -1,18 +1,18 @@
 import { lazy, Suspense, useCallback, useEffect, useRef, useState, type CSSProperties } from 'react'
-import { POINTS } from '../game/config'
 import { allPrompts, getPrompt, schedule } from '../game/content'
 import { hasPlayed, openDaily, runScore, updateDaily } from '../game/daily'
 import { disputesText, DISPUTES_KEY, isDisputed, loadDisputes, saveDisputes, toggleDispute } from '../game/disputes'
 import type { GuessResult } from '../game/matching'
 import { puzzleFor } from '../game/puzzles'
 import { finishPrompt, guess, newRun, nextPrompt, startPrompt, tick, type Run } from '../game/run'
+import { zoneOf } from '../game/scoring'
 import { isAhead, load, save as store, STORAGE_KEY, type SaveData } from '../game/storage'
 import { currentStreak } from '../game/streaks'
 import { today, useNow } from './clock'
 import { copyText } from './copy'
 import { DisputeList } from './DisputeList'
 import { Home } from './Home'
-import { inksFor } from './inks'
+import { HOME_INKS, inksFor } from './inks'
 import { Plates, type PlateState } from './Plates'
 import { Play } from './Play'
 import { Results } from './Results'
@@ -25,11 +25,11 @@ const DebugPanel = import.meta.env.DEV
   ? lazy(() => import('./DebugPanel').then((m) => ({ default: m.DebugPanel })))
   : null
 
-/** Time for the plates to slide in before the clock moves. */
+/** Time for the waters to roll in before the clock moves. */
 const LEAD_IN_MS = 800
-const PRACTICE_KEY = 'double-duty-practice'
+const PRACTICE_KEY = 'twona-practice'
 /** The day this tab is playing, so a refresh just after midnight can carry on with it. */
-const TAB_DAY_KEY = 'double-duty-tab-day'
+const TAB_DAY_KEY = 'twona-tab-day'
 
 interface State {
   save: SaveData
@@ -49,8 +49,8 @@ const storage: Pick<Storage, 'getItem' | 'setItem'> = (() => {
 
 const canSave = (() => {
   try {
-    storage.setItem('double-duty-check', '1')
-    return storage.getItem('double-duty-check') === '1'
+    storage.setItem('twona-check', '1')
+    return storage.getItem('twona-check') === '1'
   } catch {
     return false
   }
@@ -196,8 +196,9 @@ export function App() {
       result = outcome.result
       if (outcome.result?.kind === 'hit') {
         const { answer } = outcome.result
-        sounds.hit(run.found[run.index]!.length, answer.points === POINTS.sneaky)
-        announce(`${answer.text}, ${plural(answer.points, 'point')}`)
+        const zone = zoneOf(answer)
+        sounds.hit(answer.depth)
+        announce(`${answer.text}. ${zone.name}, ${plural(zone.points, 'point')}`)
       } else if (outcome.result?.kind === 'repeat') {
         sounds.repeat()
         announce(`Already got ${outcome.result.answer.text}`)
@@ -241,7 +242,10 @@ export function App() {
   const reviewing = phase === 'finished' && review !== null
   const shown = (reviewing ? review : run?.index) ?? 0
   const prompt = run ? getPrompt(run.promptIds[shown]!) : null
-  const inks = inksFor(mode === 'practice' && prompt ? allPrompts.indexOf(prompt) : phase === 'finished' && !reviewing ? 0 : shown)
+  const inks =
+    !prompt || (phase === 'finished' && !reviewing)
+      ? HOME_INKS
+      : inksFor(mode === 'practice' ? allPrompts.indexOf(prompt) : shown)
 
   let screen: PlateState = 'home'
   if (phase === 'playing') screen = 'play'
@@ -334,6 +338,7 @@ export function App() {
 
       {screen === 'results' && run && save.daily && (
         <Results
+          day={save.daily.day}
           number={puzzleFor(save.daily.day)?.number ?? 0}
           run={run}
           streak={streak}

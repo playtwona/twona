@@ -4,7 +4,7 @@ import type { Inks } from './inks'
 export type PlateState = 'home' | 'play' | 'reveal' | 'results'
 
 /**
- * The two printed plates behind everything. Changing `state` slides them;
+ * The two waters behind everything. Changing `state` slides them;
  * changing `name` swaps in a fresh pair.
  */
 export function Plates({ inks, state, name }: { inks: Inks; state: PlateState; name: string }) {

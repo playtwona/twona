@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { localDay } from '../game/days'
 import type { Day } from '../game/types'
 
-const DEBUG_KEY = 'double-duty-debug-day'
+const DEBUG_KEY = 'twona-debug-day'
 
 /** Development only: pretend it is another day. Always null in a real build. */
 export const debugDay = (): Day | null => (import.meta.env.DEV ? sessionStorage.getItem(DEBUG_KEY) : null)

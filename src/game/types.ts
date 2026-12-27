@@ -1,11 +1,10 @@
 export interface Answer {
   text: string
   aliases: string[]
-  points: number
+  /** How niche it is: 1 is what everyone says first, 5 is what almost nobody does. */
+  depth: 1 | 2 | 3 | 4 | 5
   /** Why it fits both categories. */
   note: string
-  /** Fair but obscure: scores if typed, but not part of the main list. */
-  extra?: boolean
 }
 
 export interface Prompt {
