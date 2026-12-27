@@ -1,7 +1,8 @@
 import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react'
-import { POINTS } from '../game/config'
-import { missedAnswers, promptScore } from '../game/scoring'
-import type { Answer, Prompt } from '../game/types'
+import { ZONES } from '../game/config'
+import { bestCatch, missedByZone, zoneOf } from '../game/scoring'
+import type { Prompt } from '../game/types'
+import { Fish } from './Fish'
 import { Header } from './Header'
 import { sounds } from './sound'
 import { Word } from './Word'
@@ -20,80 +21,68 @@ interface Props {
   children: ReactNode
 }
 
-const isSneaky = (answer: Answer) => answer.points === POINTS.sneaky
-
 export function Reveal({ prompt, found, rejected, left, review = false, isDisputed, onDispute, disputeList, children }: Props) {
   const heading = useRef<HTMLHeadingElement>(null)
-  const { main, extras } = missedAnswers(prompt, found)
-  const sneaky = main.filter(isSneaky)
-  const obvious = main.filter((a) => !isSneaky(a))
-  const got = prompt.answers.filter((a) => found.includes(a.text))
+  const best = bestCatch(prompt, found)
+  const others = found.filter((text) => text !== best?.text)
+  const missed = missedByZone(prompt, found)
+  const top = best !== null && best.depth === ZONES.length
 
   // The heading takes focus, not the button, so an Enter meant for a last guess can't skip the reveal.
   useEffect(() => {
     window.scrollTo(0, 0)
     heading.current?.focus({ preventScroll: true })
-    if (!review) sounds.reveal(main.length)
+    if (!review) sounds.reveal(best?.depth ?? 0)
   }, [])
 
+  let order = 0
   return (
     <>
       <Header left={left} />
       <main className="reveal" data-review={review}>
         <div className="reveal-top">
           <h1 ref={heading} tabIndex={-1}>
-            {main.length === 0 ? 'You got the lot' : `${main.length} got away`}
+            {best === null ? 'No bites' : top ? 'A Twona!' : zoneOf(best).name}
           </h1>
+          {top && <Fish className="reveal-fish" />}
           <p className="reveal-pair">{pairName(prompt)}</p>
-          {got.length > 0 ? (
-            <div className="reveal-got">
-              <p>
-                You found {got.length}, for {plural(promptScore(prompt, found), 'point')}:
-              </p>
-              <p>{got.map((a) => a.text).join(', ')}</p>
-            </div>
+          {best ? (
+            <p className="reveal-got">
+              <strong>{best.text}</strong> scored {plural(zoneOf(best).points, 'point')}.
+              {others.length > 0 && ` You also had ${others.join(' and ')}.`}
+            </p>
           ) : (
-            <p className="reveal-got">Nothing this time. Here’s what we had.</p>
+            <p className="reveal-got">Nothing this time. Here’s what was down there.</p>
           )}
           <div className="reveal-actions">{children}</div>
         </div>
 
         <div className="reveal-missed">
-          {sneaky.length > 0 && (
-            <section>
-              <h2>Sneaky, {POINTS.sneaky} points each</h2>
-              <ul className="sneaky-list">
-                {sneaky.map((a, i) => (
-                  <li key={a.text}>
-                    <Word text={a.text} sneaky order={i} still={review} />
-                    {a.note && (
-                      <span className="note" style={{ '--order': i } as CSSProperties}>
-                        {a.note}
-                      </span>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
-          {obvious.length > 0 && (
-            <section>
-              <h2>Obvious, 1 point each</h2>
-              <ul className="obvious-list">
-                {obvious.map((a, i) => (
-                  <li key={a.text}>
-                    <Word text={a.text} sneaky={false} order={sneaky.length + i} still={review} />
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
-          {extras.length > 0 && (
-            <section>
-              <h2>We’d also have taken</h2>
-              <p>{extras.map((a) => a.text).join(', ')}</p>
-            </section>
-          )}
+          {missed.map(({ zone, answers }) => {
+            const deep = answers[0]!.depth > 3
+            return (
+              <section key={zone.name}>
+                <h2>
+                  {zone.name}, {zone.points} points
+                </h2>
+                <ul className={deep ? 'deep-list' : 'shallow-list'}>
+                  {answers.map((a) => {
+                    const at = Math.min(order++, 14)
+                    return (
+                      <li key={a.text}>
+                        <Word text={a.text} deep={deep} order={at} still={review} />
+                        {deep && a.note && (
+                          <span className="note" style={{ '--order': at } as CSSProperties}>
+                            {a.note}
+                          </span>
+                        )}
+                      </li>
+                    )
+                  })}
+                </ul>
+              </section>
+            )
+          })}
           {rejected.length > 0 && (
             <section>
               <h2>You also tried</h2>

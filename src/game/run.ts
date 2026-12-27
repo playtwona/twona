@@ -1,5 +1,5 @@
 /** One play-through of a list of prompts. Pure: every function returns a new run. */
-import { LAST_WORD_GRACE_MS, MAX_GUESS_LENGTH, MAX_REJECTED, PROMPT_SECONDS } from './config'
+import { CASTS_PER_PROMPT, LAST_WORD_GRACE_MS, MAX_GUESS_LENGTH, MAX_REJECTED, PROMPT_SECONDS } from './config'
 import { checkGuess, normalize, type GuessResult } from './matching'
 import type { Prompt } from './types'
 
@@ -53,6 +53,11 @@ export function finishPrompt(run: Run, prompt: Prompt, text: string, now: number
   return endPrompt(last.result?.kind === 'hit' ? last.run : run)
 }
 
+/** Every prompt has been played, even if the last reveal is still on screen. */
+export function isOver(run: Run): boolean {
+  return run.phase === 'finished' || (run.phase === 'reveal' && run.index === run.promptIds.length - 1)
+}
+
 export function endPrompt(run: Run): Run {
   return run.phase === 'playing' ? { ...run, phase: 'reveal', deadline: null } : run
 }
@@ -63,7 +68,7 @@ export function nextPrompt(run: Run): Run {
   return { ...run, index: run.index + 1, phase: 'ready' }
 }
 
-/** Judge a guess for the current prompt. A null result means guessing is closed. */
+/** Judge a guess for the current prompt. The last cast ends it. A null result means guessing is closed. */
 export function guess(
   run: Run,
   prompt: Prompt,
@@ -76,13 +81,14 @@ export function guess(
   const result = checkGuess(prompt.answers, already, text)
   if (result.kind === 'miss') return { run: reject(current, text), result }
   if (result.kind !== 'hit') return { run: current, result }
-  const found = current.found.with(current.index, [...already, result.answer.text])
-  return { run: { ...current, found }, result }
+  const found = current.found.map((list, i) => (i === current.index ? [...list, result.answer.text] : list))
+  const next = { ...current, found }
+  return { run: found[current.index]!.length >= CASTS_PER_PROMPT ? endPrompt(next) : next, result }
 }
 
 function reject(run: Run, text: string): Run {
   const list = run.rejected[run.index]!
   const word = text.trim().slice(0, MAX_GUESS_LENGTH)
   if (list.length >= MAX_REJECTED || list.some((old) => normalize(old) === normalize(word))) return run
-  return { ...run, rejected: run.rejected.with(run.index, [...list, word]) }
+  return { ...run, rejected: run.rejected.map((old, i) => (i === run.index ? [...list, word] : old)) }
 }

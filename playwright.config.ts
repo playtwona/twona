@@ -17,5 +17,7 @@ export default defineConfig({
     command: 'npx vite build && npx vite preview --port 4180 --strictPort --base /twona/',
     url: 'http://localhost:4180/twona/',
     reuseExistingServer: false,
+    // Never a real address: the tests answer these requests themselves.
+    env: { VITE_SCORES_URL: 'http://scores.test' },
   },
 })

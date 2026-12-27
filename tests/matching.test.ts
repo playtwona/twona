@@ -4,7 +4,7 @@ import { checkGuess, editDistance, normalize } from '../src/game/matching'
 import type { Answer } from '../src/game/types'
 
 const answers = (...texts: string[]): Answer[] =>
-  texts.map((text) => ({ text, aliases: [], points: 1, note: '' }))
+  texts.map((text) => ({ text, aliases: [], depth: 1 as const, note: '' }))
 
 const hit = (list: Answer[], guess: string) => {
   const result = checkGuess(list, [], guess)

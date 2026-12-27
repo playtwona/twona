@@ -3,15 +3,22 @@ import { getPrompt } from '../game/content'
 import { runScore } from '../game/daily'
 import { msUntilNextDay } from '../game/days'
 import type { Run } from '../game/run'
-import { listedPoints, promptScore } from '../game/scoring'
+import { bestCatch, zoneOf } from '../game/scoring'
 import { shareText } from '../game/share'
+import { TOP_POINTS } from '../game/config'
+import { percentBeaten, sameCatch } from '../game/standing'
+import type { Day } from '../game/types'
 import { useNow } from './clock'
 import { copyText } from './copy'
+import { Everyone } from './Everyone'
+import { Haul } from './Haul'
 import { Header } from './Header'
 import { inksFor } from './inks'
-import { plural } from './words'
+import { useStanding } from './standing'
+import { pairName, plural } from './words'
 
 interface Props {
+  day: Day
   number: number
   run: Run
   streak: number
@@ -42,7 +49,10 @@ export function Results(props: Props) {
   const [shareNote, setShareNote] = useState({ text: '', times: 0 })
   const heading = useRef<HTMLHeadingElement>(null)
   const prompts = run.promptIds.map(getPrompt)
+  const catches = prompts.map((prompt, i) => bestCatch(prompt, run.found[i]!))
   const score = runScore(run)
+  const { standing, retry } = useStanding(props.day, run.found)
+  const beaten = typeof standing === 'object' ? percentBeaten(standing) : null
 
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -65,12 +75,17 @@ export function Results(props: Props) {
 
   return (
     <>
-      <Header left={`Double Duty No. ${number}`} />
+      <Header left={`Twona No. ${number}`} />
       <main className="results">
         <div className="results-score">
           <h1 ref={heading} tabIndex={-1}>
-            <span className="results-number">{score}</span> {score === 1 ? 'point' : 'points'}
+            <span className="results-number">{score}</span> out of {prompts.length * TOP_POINTS}
           </h1>
+          {beaten !== null && typeof standing === 'object' && (
+            <p className="beaten">
+              You beat {beaten}% of the {plural(standing.players - 1, 'other player')} so far.
+            </p>
+          )}
           <p>
             {streak > 0 ? `${plural(streak, 'day')} in a row.` : 'No streak right now.'}
             {best > streak && ` Your best is ${best}.`}
@@ -91,32 +106,31 @@ export function Results(props: Props) {
         </div>
 
         <div className="results-sheet">
-          <h2>How each pair went</h2>
-          <ol className="prints">
+          <h2>Today’s haul</h2>
+          <Haul catches={catches} />
+          <ol className="catches">
             {prompts.map((prompt, i) => {
+              const best = catches[i]!
+              const same = typeof standing === 'object' && best ? sameCatch(standing, i) : null
               const inks = inksFor(i)
-              const points = promptScore(prompt, run.found[i]!)
-              const share = Math.min(1, points / listedPoints(prompt))
-              const style = {
-                '--ink-a': inks.a,
-                '--ink-b': inks.b,
-                '--share': share,
-              } as CSSProperties
+              const style = { '--ink-a': inks.a, '--ink-b': inks.b } as CSSProperties
               return (
                 <li key={prompt.id}>
-                  <button type="button" className="print-row" style={style} onClick={() => props.onReview(i)}>
-                    <span className="print-a">{prompt.categoryA}</span>
-                    <span className="print-points">
-                      {points}
-                      <span className="visually-hidden">{points === 1 ? ' point' : ' points'}</span>
+                  <button type="button" className="catch-row" style={style} onClick={() => props.onReview(i)}>
+                    <span className="catch-pair">{pairName(prompt)}</span>
+                    <span className="catch-word">{best ? best.text : 'No bites'}</span>
+                    <span className="catch-points">
+                      {best ? zoneOf(best).points : 0}
+                      <span className="visually-hidden"> points</span>
                     </span>
-                    <span className="print-b">{prompt.categoryB}</span>
+                    {same && <span className="catch-same">{same}</span>}
                   </button>
                 </li>
               )
             })}
           </ol>
-          <p>The more you scored, the wider the overlap. Open one to see its answers.</p>
+          <p>Open one to see what else was down there.</p>
+          <Everyone standing={standing} onRetry={retry} />
           <div className="results-more">
             <button type="button" className="text-button" onClick={props.onPractice}>
               Play a practice pair

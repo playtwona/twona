@@ -1,5 +1,5 @@
 /** Small synthesised sounds: wooden type on a press bed. No audio files. */
-const KEY = 'double-duty-muted'
+const KEY = 'twona-muted'
 
 let context: AudioContext | null = null
 let muted = (() => {
@@ -64,14 +64,10 @@ const SCALE = [262, 294, 330, 392, 440, 523, 587, 659, 784, 880]
 const note = (step: number) => SCALE[Math.min(step, SCALE.length - 1)]!
 
 export const sounds = {
-  /** Climbs a scale as the player finds more. */
-  hit(count: number, sneaky: boolean) {
-    knock(note(count), 0.22)
-    if (sneaky) {
-      knock(note(count) * 1.5, 0.18, 0.08, 0.2)
-      knock(note(count) * 2, 0.16, 0.16, 0.35)
-    }
-    if (typeof navigator.vibrate === 'function') navigator.vibrate(sneaky ? [12, 40, 18] : 12)
+  /** The deeper the catch, the more notes it plays. */
+  hit(depth: number) {
+    for (let i = 0; i < depth; i++) knock(note(i * 2), 0.2, i * 0.08, 0.14 + i * 0.05)
+    if (typeof navigator.vibrate === 'function') navigator.vibrate(depth > 3 ? [12, 40, 18] : 12)
   },
   repeat: () => knock(196, 0.12),
   miss: () => knock(98, 0.16, 0, 0.09),

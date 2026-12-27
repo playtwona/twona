@@ -1,5 +1,19 @@
 /** Every number worth tuning lives here. */
-export const POINTS = { obvious: 1, sneaky: 3 } as const
+
+/** How niche an answer is. Its `depth` in the prompts file, 1 to 5, picks one of these. */
+export const ZONES = [
+  { name: 'Shallows', points: 10, emoji: '🦐' },
+  { name: 'Reef', points: 25, emoji: '🦀' },
+  { name: 'Open sea', points: 50, emoji: '🐡' },
+  { name: 'The deep', points: 75, emoji: '🦑' },
+  { name: 'Twona', points: 100, emoji: '🐟' },
+] as const
+export const TOP_POINTS = 100
+/** Shared for a prompt where nothing was caught. */
+export const NO_CATCH_EMOJI = '🥾'
+
+/** Right answers allowed per prompt. Only the deepest one scores. */
+export const CASTS_PER_PROMPT = 3
 export const PROMPT_SECONDS = 30
 export const PROMPTS_PER_DAY = 5
 
@@ -24,14 +38,6 @@ export const NOT_TYPOS = [
 
 /** A right answer still in the box counts if the page notices this soon after time ran out. */
 export const LAST_WORD_GRACE_MS = 2000
-
-/** Share-row emoji, by share of a prompt's listed points. First match wins. */
-export const EMOJI_LEVELS = [
-  { atLeast: 0.4, emoji: '🟢' },
-  { atLeast: 0.2, emoji: '🟡' },
-  { atLeast: 0.0001, emoji: '🟠' },
-  { atLeast: 0, emoji: '⚪' },
-] as const
 
 export const MAX_GUESS_LENGTH = 40
 /** Rejected guesses remembered per prompt, for "this should count". */

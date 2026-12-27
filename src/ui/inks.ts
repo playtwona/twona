@@ -1,6 +1,6 @@
 /**
- * Every prompt is printed in two inks. Where the plates overlap the browser
- * multiplies them, so `mix` is the third colour, for text that sits on top.
+ * Every prompt is two waters. Where they meet the browser multiplies their
+ * colours, so `mix` is the third one, for text that sits on top.
  */
 export interface Inks {
   a: string
@@ -8,8 +8,8 @@ export interface Inks {
   mix: string
 }
 
-export const PAPER = '#f5f6f3'
-export const INK = '#2f2748'
+export const PAPER = '#fffaf0'
+export const INK = '#0a1f4d'
 
 const channels = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16))
 
@@ -20,13 +20,15 @@ export function multiply(...colours: string[]): string {
 
 const pair = (a: string, b: string): Inks => ({ a, b, mix: multiply(PAPER, a, b) })
 
-/** In the order a day uses them. */
+export const HOME_INKS = pair('#74cad8', '#4a94e0')
+
+/** In the order a day uses them, from sunlit water down. */
 export const INK_PAIRS: readonly Inks[] = [
-  pair('#ffc533', '#55a3e4'),
-  pair('#ff97ae', '#3fbfac'),
-  pair('#ff9650', '#ab9ff2'),
-  pair('#84ccf3', '#f57ba8'),
-  pair('#f57a55', '#d78fd4'),
+  pair('#ffcb3d', '#459fd8'),
+  pair('#7cd5bd', '#4a96d6'),
+  pair('#ffa28a', '#8c9af0'),
+  pair('#f793b4', '#62b4e8'),
+  pair('#8ea2f2', '#45b8c2'),
 ]
 
 export const inksFor = (index: number): Inks => INK_PAIRS[index % INK_PAIRS.length]!

@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState, type CSSProperties, type FormEvent, type ReactNode } from 'react'
-import { MAX_GUESS_LENGTH, POINTS, PROMPT_SECONDS } from '../game/config'
+import { MAX_GUESS_LENGTH, PROMPT_SECONDS } from '../game/config'
 import type { GuessResult } from '../game/matching'
 import { msLeft, type Run } from '../game/run'
+import { bestCatch, zoneOf } from '../game/scoring'
 import type { Prompt } from '../game/types'
 import { useNow } from './clock'
 import { Header } from './Header'
+import { Hooks } from './Hooks'
 import { sounds } from './sound'
 import { Word } from './Word'
 import { pairName } from './words'
@@ -35,6 +37,7 @@ export function Play({ prompt, run, score, left, onGuess, onFinish }: Props) {
   const ms = msLeft(run, useNow(100))
   const seconds = Math.ceil(ms / 1000)
   const found = run.found[run.index]!
+  const best = bestCatch(prompt, found)
 
   useEffect(() => input.current?.focus({ preventScroll: true }), [])
 
@@ -88,6 +91,7 @@ export function Play({ prompt, run, score, left, onGuess, onFinish }: Props) {
 
         <div className="overlap">
           <div className="timer" data-hurry={seconds <= 5}>
+            <Hooks used={found.length} />
             <span className="timer-ticks" aria-hidden="true">
               {TICKS.map((i) => (
                 <i key={i} data-spent={i >= seconds} />
@@ -98,23 +102,21 @@ export function Play({ prompt, run, score, left, onGuess, onFinish }: Props) {
             </span>
           </div>
 
-          <ul
-            className="found"
-            ref={list}
-            data-size={found.length > 9 ? 'small' : found.length > 4 ? 'medium' : 'large'}
-            aria-label="Found so far"
-          >
+          <ul className="found" ref={list} aria-label="Found so far">
             {found.map((text) => {
               const answer = prompt.answers.find((a) => a.text === text)!
               const again = last?.kind === 'repeat' && last.text === text
               return (
-                <li key={text}>
+                <li key={text} data-best={answer === best}>
                   <Word
                     key={again ? last.id : text}
                     text={text}
-                    sneaky={answer.points === POINTS.sneaky}
+                    deep={answer.depth > 3}
                     nudge={again}
                   />
+                  <span className="found-zone">
+                    {zoneOf(answer).name}, {zoneOf(answer).points}
+                  </span>
                 </li>
               )
             })}

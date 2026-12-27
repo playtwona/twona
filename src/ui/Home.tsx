@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
-import { PROMPT_SECONDS, PROMPTS_PER_DAY } from '../game/config'
+import { CASTS_PER_PROMPT, PROMPT_SECONDS, ZONES } from '../game/config'
 import { Header } from './Header'
+import logo from './logo.webp'
 
 interface Props {
   /** Null when there is no puzzle to play today. */
@@ -25,10 +26,11 @@ export function Home({ puzzleNumber, playedScore, streak, canSave, takeFocus, on
     <>
       <Header left={streak > 0 ? `${streak}-day streak` : ''} />
       <main className="home" ref={main} tabIndex={-1}>
-        <h1 className="home-title">
-          <span className="home-double">Double</span> <span className="home-duty">Duty</span>
+        <h1>
+          <img className="home-logo" src={logo} alt="Twona" width="1100" height="701" />
         </h1>
         <div className="home-middle">
+          <p className="home-rules">Name something that fits both. The fewer people who’d think of it, the deeper you fish.</p>
           {puzzleNumber === null ? (
             <p>The first puzzle isn’t out yet. Check your device’s date.</p>
           ) : playedScore !== null ? (
@@ -38,19 +40,25 @@ export function Home({ puzzleNumber, playedScore, streak, canSave, takeFocus, on
               Play No. {puzzleNumber}
             </button>
           )}
-        </div>
-        <p className="home-rules">
-          Two categories, {PROMPT_SECONDS} seconds. Name everything that fits both. {PROMPTS_PER_DAY} pairs a day.
-        </p>
-        <div className="home-example">
-          <p>
-            Say it’s a month, and something an army does. That’s <strong>March</strong>. The obvious ones score 1, the
-            sneaky ones 3, and a wrong guess costs nothing.
-          </p>
-          {!canSave && <p>This browser isn’t letting us save, so refreshing will lose your game.</p>}
           <button type="button" className="text-button" onClick={onPractice}>
             Practice first
           </button>
+          {!canSave && <p>This browser isn’t letting us save, so refreshing will lose your game.</p>}
+        </div>
+        <div className="home-how">
+          <p>
+            A month, and something an army does? <strong>March</strong>. You get {PROMPT_SECONDS} seconds and{' '}
+            {CASTS_PER_PROMPT} right answers a round, and only the deepest one scores.
+          </p>
+          <ol className="zones">
+            {ZONES.map((zone) => (
+              <li key={zone.name}>
+                <span aria-hidden="true">{zone.emoji}</span>
+                <span>{zone.name}</span>
+                <strong>{zone.points}</strong>
+              </li>
+            ))}
+          </ol>
         </div>
       </main>
     </>

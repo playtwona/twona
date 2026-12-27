@@ -3,7 +3,15 @@ import { expect, test, type Page } from '@playwright/test'
 const field = (page: Page) => page.getByRole('textbox')
 const button = (page: Page, name: string | RegExp) => page.getByRole('button', { name })
 
-async function open(page: Page, at: string) {
+/** What the score server would say. Null means it can't be reached. */
+async function answerScores(page: Page, standing: object | null) {
+  await page.route('http://scores.test/**', (route) =>
+    standing ? route.fulfill({ json: standing, headers: { 'Access-Control-Allow-Origin': '*' } }) : route.abort(),
+  )
+}
+
+async function open(page: Page, at: string, standing: object | null = null) {
+  await answerScores(page, standing)
   await page.clock.install({ time: new Date(at) })
   await page.goto('./')
 }
@@ -30,12 +38,13 @@ test('plays a day by keyboard, shares it, and will not replay it', async ({ page
   await say(page, 'Cobras')
   await say(page, 'wombat')
   await say(page, 'JAGUAR')
-  await expect(page.getByText('4 pts')).toBeVisible()
+  await expect(page.getByText('50 pts')).toBeVisible()
+  await expect(page.getByRole('img', { name: '1 cast left' })).toBeVisible()
   await expect(field(page)).toBeFocused()
   await expect(page.getByRole('list', { name: 'Found so far' }).getByRole('listitem')).toHaveCount(2)
 
   await button(page, 'I’m done').click()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('13 got away')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Open sea')
   await expect(page.getByRole('heading', { level: 1 })).toBeFocused()
   await button(page, 'This should count: wombat').click()
   await expect(button(page, /^Noted/)).toBeVisible()
@@ -45,7 +54,7 @@ test('plays a day by keyboard, shares it, and will not replay it', async ({ page
   }
   await button(page, 'See your score').click()
 
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('4 points')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('50 out of 500')
   await expect(page.getByText('1 day in a row')).toBeVisible()
   await expect(button(page, /Copy the 1 guess/)).toBeVisible()
   await page.evaluate(() => {
@@ -56,16 +65,16 @@ test('plays a day by keyboard, shares it, and will not replay it', async ({ page
   })
   await button(page, 'Share score').click()
   await expect(page.getByText('Copied, ready to paste.')).toBeVisible()
-  expect(await page.title()).toBe('Double Duty #1 Score: 4 🟠⚪⚪⚪⚪')
+  expect(await page.title()).toBe('Twona #1 50/500 🐡🥾🥾🥾🥾')
 
   await page.reload()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('4 points')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('50 out of 500')
   await expect(button(page, /^Play No/)).toHaveCount(0)
 
   await button(page, /An animal/).click()
   await expect(page.getByText('Barracuda')).toBeVisible()
   await button(page, 'Back to results').click()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('4 points')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('50 out of 500')
 })
 
 test('a refresh mid-prompt keeps the answers and does not add time', async ({ page }) => {
@@ -79,7 +88,7 @@ test('a refresh mid-prompt keeps the answers and does not add time', async ({ pa
   expect(left).toBeGreaterThan(10)
   expect(left).toBeLessThanOrEqual(19)
   await page.clock.runFor(20_000)
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('got away')
+  await expect(page.getByText('Mustang scored 10 points.')).toBeVisible()
 })
 
 test('a right answer still in the box when time runs out is counted', async ({ page }) => {
@@ -87,7 +96,7 @@ test('a right answer still in the box when time runs out is counted', async ({ p
   await button(page, 'Play No. 1').click()
   await field(page).fill('viper')
   await page.clock.runFor(32_000)
-  await expect(page.getByText('You found 1, for 1 point')).toBeVisible()
+  await expect(page.getByText('Viper scored 25 points.')).toBeVisible()
 })
 
 test('unrevealed answers are never in the page', async ({ page }) => {
@@ -141,7 +150,7 @@ test('practice uses its own prompts and leaves the streak alone', async ({ page 
   await expect(page.getByText('A flower + a color')).toBeVisible()
   await button(page, 'Leave practice').click()
   await expect(button(page, 'Play No. 1')).toBeVisible()
-  expect(await page.evaluate(() => localStorage.getItem('double-duty'))).toBeNull()
+  expect(await page.evaluate(() => localStorage.getItem('twona'))).toBeNull()
 })
 
 test('nothing scrolls sideways at common sizes', async ({ page }) => {
@@ -159,7 +168,7 @@ test('a right answer still in the box counts when the player presses done', asyn
   await button(page, 'Play No. 1').click()
   await field(page).fill('viper')
   await button(page, 'I’m done').click()
-  await expect(page.getByText('You found 1, for 1 point')).toBeVisible()
+  await expect(page.getByText('Viper scored 25 points.')).toBeVisible()
 })
 
 test('the question is part of the box’s name, so a screen reader says it', async ({ page }) => {
@@ -183,16 +192,16 @@ test('a tab that fell behind cannot undo a finished day', async ({ page }) => {
   await button(page, 'Play No. 1').click()
   const finished = await page.evaluate(() => {
     // Written from this same page, so no storage event fires: just like a frozen tab.
-    const save = JSON.parse(localStorage.getItem('double-duty')!)
+    const save = JSON.parse(localStorage.getItem('twona')!)
     save.daily.run = { ...save.daily.run, index: 4, phase: 'finished', deadline: null }
     save.scores = { '2026-12-25': 0 }
     save.streak = { current: 1, best: 1, lastDay: '2026-12-25' }
-    localStorage.setItem('double-duty', JSON.stringify(save))
-    return localStorage.getItem('double-duty')
+    localStorage.setItem('twona', JSON.stringify(save))
+    return localStorage.getItem('twona')
   })
   await say(page, 'jaguar')
   await expect(page.getByText('Next puzzle in')).toBeVisible()
-  expect(await page.evaluate(() => localStorage.getItem('double-duty'))).toBe(finished)
+  expect(await page.evaluate(() => localStorage.getItem('twona'))).toBe(finished)
 })
 
 test('the box and the newest word stay visible above a phone keyboard', async ({ page }) => {
@@ -202,10 +211,50 @@ test('the box and the newest word stay visible above a phone keyboard', async ({
     await page.setViewportSize({ width, height })
     await page.reload()
     await button(page, 'Play No. 1').click()
-    for (const word of ['jaguar', 'mustang', 'cobra', 'viper', 'impala', 'falcon', 'bobcat', 'barracuda']) await say(page, word)
+    for (const word of ['jaguar', 'barracuda']) await say(page, word)
     await expect(field(page)).toBeInViewport({ ratio: 1 })
     await expect(page.locator('.word').last()).toBeInViewport({ ratio: 0.95 })
     const size = await page.locator('.zone-a .category').evaluate((el) => parseFloat(getComputedStyle(el).fontSize))
     expect(size, `${width}x${height}`).toBeGreaterThanOrEqual(16)
   }
+})
+
+test('the third catch ends the round, and only the deepest scores', async ({ page }) => {
+  await open(page, '2026-12-25T12:00:00')
+  await button(page, 'Play No. 1').click()
+  for (const word of ['jaguar', 'panda', 'cobra']) await say(page, word)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('A Twona!')
+  await expect(page.getByText('Panda scored 100 points. You also had Jaguar and Cobra.')).toBeVisible()
+})
+
+test('shows how the day compares with everyone else', async ({ page }) => {
+  const sent: { day: string; player: string; found: string[][] }[] = []
+  page.on('request', (request) => {
+    if (request.url() === 'http://scores.test/api/results' && request.method() === 'POST') sent.push(request.postDataJSON())
+  })
+  const scores = [{ score: 0, players: 3 }, { score: 120, players: 2 }]
+  await open(page, '2026-12-25T12:00:00', { score: 120, players: 5, scores, sameCatch: [2, 0, 0, 0, 0] })
+  await button(page, 'Play No. 1').click()
+  await say(page, 'jaguar')
+  for (let i = 0; i < 5; i++) {
+    await button(page, 'I’m done').click()
+    await button(page, i < 4 ? 'Next pair' : 'See your score').click()
+  }
+  await expect(page.getByText('You beat 75% of the 4 other players so far.')).toBeVisible()
+  await expect(page.getByText('25% of others caught this')).toBeVisible()
+  await expect(page.getByText('The average score is 48.')).toBeVisible()
+  expect(sent[0]).toMatchObject({ day: '2026-12-25', found: [['Jaguar'], [], [], [], []] })
+  await page.reload()
+  await expect(page.getByText(/You beat 75%/)).toBeVisible()
+  expect(new Set(sent.map((s) => s.player)).size).toBe(1)
+})
+
+test('still works when the scoreboard is down, and can try again', async ({ page }) => {
+  await open(page, '2026-12-25T12:00:00')
+  await finishDay(page)
+  await expect(page.getByText('We couldn’t reach the scoreboard.')).toBeVisible()
+  await page.unroute('http://scores.test/**')
+  await answerScores(page, { score: 0, players: 1, scores: [{ score: 0, players: 1 }], sameCatch: [0, 0, 0, 0, 0] })
+  await button(page, 'Try again').click()
+  await expect(page.getByText('You’re the first one in.')).toBeVisible()
 })

@@ -2,6 +2,13 @@
 
 Work in `~/Projects/double-duty`. Do phase 0, then phase 1, then STOP for the user's review of the prompts before building anything else.
 
+## Changes since this plan was written
+2026-12-26, which replace what the sections below say:
+- The game is called **Twona** and has a sea theme.
+- Niche answers replace many answers. Each round allows three right answers and only the deepest scores: Shallows 10, Reef 25, Open sea 50, The deep 75, Twona 100.
+- A small backend now compares a day's score with everyone else's. See "The score server" in the README.
+- Later: move hosting to our own domain with a pipeline that tests and publishes on every merge, then make the repo private. GitHub Pages needs it public until then.
+
 ## Background
 The user wants a daily browser game that could later be monetized (ads or a paid unlimited mode). What they like is that everyone knows something about the topic. They chose to start without multiplayer. Originality is not required. "Double Duty" was picked because it works solo, needs no other players or crowd data, and has short answer lists that can be checked by hand. React + Vite, local-midnight rollover and no wrong-guess penalty are suggested defaults the user can change.
 

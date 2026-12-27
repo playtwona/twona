@@ -8,9 +8,10 @@ export interface Puzzle {
   promptIds: string[]
 }
 
-/** The puzzle for a day, or null before the first one. The schedule repeats when it runs out. */
+/** The puzzle for a day, or null before the first one. */
 export function puzzleFor(day: Day): Puzzle | null {
   const index = daysBetween(FIRST_DAY, day)
   if (!(index >= 0)) return null
-  return { number: index + 1, promptIds: schedule.daily[index % schedule.daily.length]! }
+  const promptIds = schedule.dated[day] ?? schedule.rotation[index % schedule.rotation.length]!
+  return { number: index + 1, promptIds }
 }

@@ -54,10 +54,23 @@ describe('daylight saving', () => {
 
 describe('puzzleFor', () => {
   it('starts at 1, advances daily and repeats the schedule', () => {
-    expect(puzzleFor(FIRST_DAY)).toEqual({ number: 1, promptIds: schedule.daily[0] })
-    expect(puzzleFor('2026-12-26')).toEqual({ number: 2, promptIds: schedule.daily[1] })
-    const later = localDay(new Date(2026, 11, 25 + schedule.daily.length))
-    expect(puzzleFor(later)).toEqual({ number: schedule.daily.length + 1, promptIds: schedule.daily[0] })
+    expect(puzzleFor(FIRST_DAY)).toEqual({ number: 1, promptIds: schedule.rotation[0] })
+    expect(puzzleFor('2026-12-26')).toEqual({ number: 2, promptIds: schedule.rotation[1] })
+    const later = localDay(new Date(2026, 11, 25 + schedule.rotation.length))
+    expect(puzzleFor(later)).toEqual({ number: schedule.rotation.length + 1, promptIds: schedule.rotation[0] })
+  })
+
+  it('can add a puzzle on a date without moving any other day', () => {
+    const days = Array.from({ length: 60 }, (_, i) => localDay(new Date(2026, 11, 25 + i)))
+    const before = days.map(puzzleFor)
+    schedule.dated['2027-01-10'] = ['new']
+    try {
+      const changed = days.filter((day, i) => puzzleFor(day)!.promptIds !== before[i]!.promptIds)
+      expect(changed).toEqual(['2027-01-10'])
+      expect(puzzleFor('2027-01-10')).toEqual({ number: 17, promptIds: ['new'] })
+    } finally {
+      delete schedule.dated['2027-01-10']
+    }
   })
 
   it('has nothing before the first day or for a bad date', () => {

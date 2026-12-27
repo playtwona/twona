@@ -1,21 +1,30 @@
+import { ZONES } from './config'
 import type { Answer, Prompt } from './types'
 
-const total = (answers: Answer[]) => answers.reduce((sum, answer) => sum + answer.points, 0)
+export const zoneOf = (answer: Answer) => ZONES[answer.depth - 1]!
+
+/** The deepest answer found, which is the only one that scores. The first of equals wins. */
+export function bestCatch(prompt: Prompt, found: readonly string[]): Answer | null {
+  let best: Answer | null = null
+  for (const text of found) {
+    const answer = prompt.answers.find((a) => a.text === text)
+    if (answer && answer.depth > (best?.depth ?? 0)) best = answer
+  }
+  return best
+}
 
 export function promptScore(prompt: Prompt, found: readonly string[]): number {
-  return total(prompt.answers.filter((answer) => found.includes(answer.text)))
+  const best = bestCatch(prompt, found)
+  return best ? zoneOf(best).points : 0
 }
 
-/** Points on the main list. Extras can push a score past this. */
-export function listedPoints(prompt: Prompt): number {
-  return total(prompt.answers.filter((answer) => !answer.extra))
-}
-
-/** What to show after a prompt: main answers first, obscure extras kept apart. */
-export function missedAnswers(prompt: Prompt, found: readonly string[]) {
-  const missed = prompt.answers.filter((answer) => !found.includes(answer.text))
-  return {
-    main: missed.filter((answer) => !answer.extra),
-    extras: missed.filter((answer) => answer.extra),
-  }
+/** What got away, grouped by zone from the deepest up. Zones with nothing left are skipped. */
+export function missedByZone(prompt: Prompt, found: readonly string[]) {
+  return [...ZONES]
+    .map((zone, i) => ({
+      zone,
+      answers: prompt.answers.filter((a) => a.depth === i + 1 && !found.includes(a.text)),
+    }))
+    .filter(({ answers }) => answers.length > 0)
+    .reverse()
 }
