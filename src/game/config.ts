@@ -26,16 +26,6 @@ export const TYPO_RULES = [
   { minLength: 6, maxTypos: 1 },
 ] as const
 
-/**
- * Real words one slip away from an answer. They mean what they say, so they are
- * never read as a typo: "butter" is not "batter". Singular, spelled normally.
- */
-export const NOT_TYPOS = [
-  'august', 'augusta', 'batter', 'battery', 'better', 'bitter', 'butter', 'cheery', 'cooker', 'dollar', 'heater',
-  'marlin', 'martin', 'merlin', 'pierce', 'pierre', 'rocker', 'rocket', 'slide', 'slider', 'spider', 'trailer',
-  'trainer', 'violent', 'whisk', 'whiskey', 'winner',
-] as const
-
 /** A right answer still in the box counts if the page notices this soon after time ran out. */
 export const LAST_WORD_GRACE_MS = 2000
 

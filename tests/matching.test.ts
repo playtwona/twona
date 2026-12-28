@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import { getPrompt } from '../src/game/content'
-import { checkGuess, editDistance, normalize } from '../src/game/matching'
+import { checkGuess, normalize } from '../src/game/matching'
+import { editDistance } from '../src/game/spelling'
 import type { Answer } from '../src/game/types'
+import misspellings from './misspellings.json'
 
 const answers = (...texts: string[]): Answer[] =>
   texts.map((text) => ({ text, aliases: [], depth: 1 as const, note: '' }))
@@ -40,12 +42,17 @@ describe('checkGuess', () => {
     expect(hit(list, 'toes')).toBe('Toe')
   })
 
-  it('allows typos on long words only', () => {
-    expect(hit(answers('Barracuda'), 'baracuda')).toBe('Barracuda')
+  it('allows wrong letters on long words, and more when it still sounds right', () => {
     expect(hit(answers('Philadelphia'), 'philedelpia')).toBe('Philadelphia')
-    expect(hit(answers('Rose'), 'rise')).toBe('miss')
-    expect(hit(answers('Viper'), 'vipar')).toBe('miss')
-    expect(hit(answers('Barracuda'), 'barakuda')).toBe('miss')
+    expect(hit(answers('Barracuda'), 'barakuda')).toBe('Barracuda')
+    expect(hit(answers('Viper'), 'vipar')).toBe('Viper')
+    expect(hit(answers('Bagel'), 'bagle')).toBe('Bagel')
+    expect(hit(answers('Sapphire'), 'safire')).toBe('Sapphire')
+  })
+
+  it('does not stretch one word into another', () => {
+    const pairs = [['Rose', 'rise'], ['Peach', 'patch'], ['Crane', 'crown'], ['Quail', 'kale'], ['Olympus', 'olympia'], ['Pierre', 'poor']]
+    for (const [answer, guess] of pairs) expect(hit(answers(answer!), guess!), guess).toBe('miss')
   })
 
   it('refuses a typo that is equally close to two answers', () => {
@@ -71,4 +78,20 @@ describe('checkGuess', () => {
 it('counts a swap of neighbours as one edit', () => {
   expect(editDistance('mustnag', 'mustang')).toBe(1)
   expect(editDistance('kitten', 'sitting')).toBe(3)
+})
+
+it('understands nearly every common misspelling, and never as the wrong answer', () => {
+  const missed: string[] = []
+  let total = 0
+  for (const [id, words] of Object.entries(misspellings)) {
+    for (const [answer, spellings] of Object.entries(words as Record<string, string[]>)) {
+      for (const spelling of spellings) {
+        total += 1
+        const got = hit(getPrompt(id).answers, spelling)
+        if (got !== answer) missed.push(spelling)
+        expect([answer, 'miss'], spelling).toContain(got)
+      }
+    }
+  }
+  expect(missed.length / total, missed.join(', ')).toBeLessThan(0.05)
 })

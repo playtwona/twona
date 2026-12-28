@@ -227,6 +227,16 @@ test('the third catch ends the round, and only the deepest scores', async ({ pag
   await expect(page.getByText('Panda scored 100 points. You also had Jaguar and Cobra.')).toBeVisible()
 })
 
+test('a misspelled answer counts, and says what it was taken for', async ({ page }) => {
+  await open(page, '2026-12-25T12:00:00')
+  await button(page, 'Play No. 1').click()
+  await say(page, 'barakuda')
+  await expect(page.getByText('75 pts')).toBeVisible()
+  await expect(page.getByText('“barakuda” is Barracuda')).toBeVisible()
+  await say(page, 'jaguars')
+  await expect(page.getByText(/is Jaguar/)).toHaveCount(0)
+})
+
 test('shows how the day compares with everyone else', async ({ page }) => {
   const sent: { day: string; player: string; found: string[][] }[] = []
   page.on('request', (request) => {

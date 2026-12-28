@@ -1,4 +1,5 @@
-import { NOT_TYPOS, TYPO_RULES } from './config'
+import realWords from '../../content/real-words.json'
+import { misspelling } from './spelling'
 import type { Answer } from './types'
 
 export type GuessResult =
@@ -6,6 +7,12 @@ export type GuessResult =
   | { kind: 'repeat'; answer: Answer }
   | { kind: 'miss' }
   | { kind: 'empty' }
+
+/**
+ * Real words that look or sound like an answer. They mean what they say, so they
+ * are never read as a misspelling: "butter" is not "batter".
+ */
+export const NOT_TYPOS: ReadonlySet<string> = new Set(realWords)
 
 /** Lowercase letters and digits only: no accents, punctuation, spaces or leading "the". */
 export function normalize(text: string): string {
@@ -33,27 +40,6 @@ export function answerKeys(answer: Answer): string[] {
   return [answer.text, ...answer.aliases].map(normalize)
 }
 
-/** Edits between two words, counting a swap of neighbouring letters as one. */
-export function editDistance(a: string, b: string): number {
-  const rows = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array<number>(b.length).fill(0)])
-  for (let j = 0; j <= b.length; j++) rows[0]![j] = j
-  for (let i = 1; i <= a.length; i++) {
-    for (let j = 1; j <= b.length; j++) {
-      const cost = a[i - 1] === b[j - 1] ? 0 : 1
-      let best = Math.min(rows[i - 1]![j]! + 1, rows[i]![j - 1]! + 1, rows[i - 1]![j - 1]! + cost)
-      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
-        best = Math.min(best, rows[i - 2]![j - 2]! + 1)
-      }
-      rows[i]![j] = best
-    }
-  }
-  return rows[a.length]![b.length]!
-}
-
-function typosAllowed(key: string): number {
-  return TYPO_RULES.find((rule) => key.length >= rule.minLength)?.maxTypos ?? 0
-}
-
 function findAnswer(answers: Answer[], guess: string): Answer | null {
   const exact = answers.find((answer) => answerKeys(answer).includes(guess))
   if (exact) return exact
@@ -64,18 +50,14 @@ function findAnswer(answers: Answer[], guess: string): Answer | null {
   )
   if (plurals.length > 0) return plurals.length === 1 ? plurals[0]! : null
 
-  if ([...guessForms].some((form) => (NOT_TYPOS as readonly string[]).includes(form))) return null
+  if ([...guessForms].some((form) => NOT_TYPOS.has(form))) return null
 
   let best: { answer: Answer; distance: number } | null = null
   let tied = false
   for (const answer of answers) {
-    // People rarely mistype the first letter, and requiring it keeps
-    // different words apart, such as Corona and Verona.
     const distances = answerKeys(answer)
-      .filter((key) => key[0] === guess[0])
-      .map((key) => ({ distance: editDistance(guess, key), allowed: typosAllowed(key) }))
-      .filter(({ distance, allowed }) => distance <= allowed)
-      .map(({ distance }) => distance)
+      .map((key) => misspelling(guess, key))
+      .filter((distance) => distance !== null)
     if (distances.length === 0) continue
     const distance = Math.min(...distances)
     if (!best || distance < best.distance) {
@@ -86,6 +68,12 @@ function findAnswer(answers: Answer[], guess: string): Answer | null {
     }
   }
   return best && !tied ? best.answer : null
+}
+
+/** Whether a guess was counted despite its spelling. Plurals and other names for the answer are fine as they are. */
+export function wasRespelled(answer: Answer, text: string): boolean {
+  const forms = pluralForms(normalize(text))
+  return !answerKeys(answer).some((key) => [...pluralForms(key)].some((form) => forms.has(form)))
 }
 
 /** Judge a guess. `found` holds the text of answers already scored. */
